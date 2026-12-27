@@ -7,6 +7,9 @@
 <meta name="claude:search" content="Portfolio of Deeksha Goyal, a visual designer and illustrator. It opens on her work: a coral isometric city, project pages full of pictures, experience and contact. An optional Daydream side has a pixel-art pond and a walk-in grocery shop where each stand is a project. Covers healthtech branding, event booths, webinar campaigns, print, packaging and isometric illustration.">
 <meta name="description" content="Deeksha Goyal is a visual designer and illustrator in Delhi NCR, India. She turns complicated health, data and AI products into decks, web pages, event booths, packaging and illustrations that are easy to understand.">
 <link rel="artifact-thumbnail" href="images/thumb.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&family=Londrina+Outline&family=Londrina+Solid:wght@400;900&family=Caveat:wght@600&family=Poppins:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
@@ -804,8 +807,9 @@ body.tech #cur .cstar svg,.istar svg{filter:drop-shadow(0 0 5px rgba(122,169,255
 .skyform{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
 .skyform h3{margin:0 0 4px;font-weight:500;font-size:19px;letter-spacing:-.02em}
 .skyform label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:500;color:#444}
-.skyform input{font:400 14px 'Poppins',sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfaf8;color:#111;outline:0;transition:border-color .2s,box-shadow .2s}
-.skyform input:focus{border-color:#8fa9ff;box-shadow:0 0 0 3px rgba(122,169,255,.2)}
+.skyform input,.skyform textarea{font:400 14px 'Poppins',sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfaf8;color:#111;outline:0;transition:border-color .2s,box-shadow .2s}
+.skyform input:focus,.skyform textarea:focus{border-color:#8fa9ff;box-shadow:0 0 0 3px rgba(122,169,255,.2)}
+.skyform textarea{resize:vertical;min-height:104px;line-height:1.5}
 .skyform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .skyform small{font-size:11.5px;line-height:1.5;color:var(--mut)}
 .skyform .tbtn{align-self:flex-start;cursor:pointer;font-family:inherit}
@@ -821,7 +825,9 @@ body.tech #cur .cstar svg,.istar svg{filter:drop-shadow(0 0 5px rgba(122,169,255
 .sk-net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block}
 
 #t-sky{background:#090a0e;color:#eceef3;box-shadow:0 0 0 100vmax #090a0e;clip-path:inset(0 -100vmax)}
-#skyd>section#t-sky{border-left-color:rgba(255,255,255,.04);border-right-color:rgba(255,255,255,.04)}
+#techworld #t-sky .sky{min-height:560px}
+@media (max-width:900px){#techworld #t-sky .sky{min-height:360px}}
+#techworld>section#t-sky,#skyd>section#t-sky{border-left-color:rgba(255,255,255,.04);border-right-color:rgba(255,255,255,.04)}
 #t-sky .thead h2{color:#fff}
 #t-sky .chip{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#c7cad3}
 #t-sky .skyp{color:#9aa0ad}
@@ -836,9 +842,9 @@ body.tech #cur .cstar svg,.istar svg{filter:drop-shadow(0 0 5px rgba(122,169,255
 #t-sky .skyform{background:#12141b;border-color:rgba(255,255,255,.1)}
 #t-sky .skyform h3{color:#fff}
 #t-sky .skyform label{color:#b5bac6}
-#t-sky .skyform input{background:#0b0c11;border-color:rgba(255,255,255,.14);color:#fff}
-#t-sky .skyform input::placeholder{color:#5f6573}
-#t-sky .skyform input:focus{border-color:#d9dce4;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
+#t-sky .skyform input,#t-sky .skyform textarea{background:#0b0c11;border-color:rgba(255,255,255,.14);color:#fff}
+#t-sky .skyform input::placeholder,#t-sky .skyform textarea::placeholder{color:#5f6573}
+#t-sky .skyform input:focus,#t-sky .skyform textarea:focus{border-color:#d9dce4;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
 #t-sky .skyform small,#t-sky .skycount{color:#7d8392}
 #t-sky .skyform .tbtn.dark{background:#fff;color:#111}
 #t-sky .skymsg{color:#b9e8d3}#t-sky .skymsg.err{color:#ff9a8f}
@@ -888,8 +894,8 @@ body.tech #gal{display:none}
 @media (max-width:560px){#gpanel{padding:14px}#gpanel .gcard{padding:22px 20px 20px}#gpanel p{font-size:14px;line-height:1.5;margin-bottom:9px;text-wrap:pretty}#gpanel .glinks{gap:7px}#gpanel .glinks a{font-size:12.5px;padding:7px 12px}}
 #gpanel form{display:flex;flex-direction:column;gap:11px;margin-top:8px}
 #gpanel label{display:flex;flex-direction:column;gap:5px;font:500 12px 'Poppins',sans-serif;color:#444}
-#gpanel input{font:400 14px 'Poppins',sans-serif;padding:10px 12px;border:1.5px solid #2b2b2b;border-radius:10px;background:#fff;outline:0}
-#gpanel input:focus{box-shadow:0 0 0 3px #bcd7ff}
+#gpanel input,#gpanel textarea{font:400 14px 'Poppins',sans-serif;padding:10px 12px;border:1.5px solid #2b2b2b;border-radius:10px;background:#fff;outline:0}
+#gpanel input:focus,#gpanel textarea:focus{box-shadow:0 0 0 3px #bcd7ff}
 #gpanel .hp{position:absolute;left:-9999px;opacity:0;width:1px;height:1px}
 #gpanel form small{font:400 11.5px/1.5 'Poppins',sans-serif;color:#7a8499}
 #gpanel form button{align-self:flex-start;font:500 14px 'Poppins',sans-serif;border:1.5px solid #2b2b2b;background:#e5493a;color:#fff;padding:11px 20px;border-radius:999px;cursor:pointer;box-shadow:3px 3px 0 #2b2b2b}
@@ -1006,7 +1012,7 @@ body:not(.tech) #addme{display:none!important}
 .pf:hover span{opacity:1}.pf:hover small{opacity:1;max-height:14px}
 .pttl{position:absolute;left:50%;top:clamp(64px,10vh,92px);transform:translateX(-50%);text-align:center;pointer-events:none;font-family:ui-monospace,'SF Mono',Menlo,monospace;color:#d8f2ea;text-shadow:0 2px 10px #021}
 .pttl span{display:block;font-size:11px;letter-spacing:.34em;color:#8fd1c0}
-.pttl b{display:block;font:400 clamp(26px,3.4vw,46px)/1.1 'Instrument Serif',Georgia,serif;margin:8px 0 6px;letter-spacing:0}
+.pttl b{display:block;white-space:nowrap;font:400 clamp(26px,3.4vw,46px)/1.1 'Instrument Serif',Georgia,serif;margin:8px 0 6px;letter-spacing:0}
 .pttl i{font-style:normal;font-size:11px;letter-spacing:.14em;color:#8fd1c0}
 .pbtn{position:absolute;left:50%;bottom:clamp(132px,17vh,160px);transform:translateX(-50%);z-index:9;font:500 13px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#07262a;background:#f2d14a;border:2px solid #07262a;box-shadow:4px 4px 0 #07262a;padding:13px 22px;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .pbtn:hover{transform:translate(calc(-50% - 2px),-2px);box-shadow:6px 6px 0 #07262a}
@@ -1594,6 +1600,7 @@ body.tech #techworld :is(a,button,summary,input):not(.case):focus-visible,body.t
 #skyd.techworld{display:none;position:fixed;inset:0;z-index:97;min-height:0;overflow:auto;background:#090a0e;overscroll-behavior:contain}
 #skyd.techworld.on{display:block}
 #skyd #t-sky{box-shadow:none;clip-path:none;border:0;max-width:1240px;margin:0 auto;padding:22px clamp(18px,4vw,56px) 110px}
+body.tech #skyx{display:none}
 .skyx{min-height:44px;padding:0 18px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:none;color:#fff;font:500 15px 'Poppins',sans-serif;cursor:pointer;margin-bottom:26px}
 body:has(#skyd.on) #badge{display:none}
 
@@ -1613,33 +1620,34 @@ body:has(#gpanel.on .maker) #badge{display:none}
 #gpanel .maker{width:min(840px,100%);max-height:calc(100dvh - 24px);padding:24px 28px 24px}
 #gpanel .maker h3{outline:0;margin:0 60px 4px 0;font-size:36px}
 #gpanel .maker .mkp{margin:0 0 14px;font-size:14px;line-height:1.5}
-#gpanel .mk{--sw:26px;--art:256px;display:grid;margin:0;gap:12px 24px;align-items:start;grid-template-columns:var(--art) minmax(0,1fr) minmax(0,1fr);grid-template-areas:'art kind kind' 'art sp sp' 'art c1 c2' 'paint name work' 'tools email send' 'msg msg msg'}
-.mk-kind{grid-area:kind}.mk-sp{grid-area:sp}.mk-art{grid-area:art}.mk-c1{grid-area:c1}.mk-c2{grid-area:c2}.mk-paint{grid-area:paint}.mk-tools{grid-area:tools}.mk-name{grid-area:name}.mk-work{grid-area:work}.mk-email{grid-area:email}.mk-send{grid-area:send}.mk-msg{grid-area:msg}
+#gpanel .mk{--sw:26px;--art:256px;display:grid;margin:0;gap:12px 24px;align-items:start;grid-template-columns:var(--art) minmax(0,1fr) minmax(0,1fr);grid-template-areas:'art kind kind' 'art sp sp' 'art c1 c2' 'paint name note' 'tools work note' 'msg email send'}
+.mk-kind{grid-area:kind}.mk-sp{grid-area:sp}.mk-art{grid-area:art}.mk-c1{grid-area:c1}.mk-c2{grid-area:c2}.mk-paint{grid-area:paint}.mk-tools{grid-area:tools}.mk-name{grid-area:name}.mk-work{grid-area:work}.mk-email{grid-area:email}.mk-note{grid-area:note;align-self:stretch}.mk-send{grid-area:send}.mk-msg{grid-area:msg}
 #gpanel .mk #pdc{display:block;box-sizing:border-box;width:var(--art);height:var(--art);image-rendering:pixelated;border:2px solid #2b2b2b;background:repeating-conic-gradient(#d8ece6 0 25%,#cfe8e0 0 50%) 0 0/16px 16px;touch-action:none;cursor:crosshair;box-shadow:4px 4px 0 #2b2b2b}
 #gpanel .mk .pal{display:grid;grid-template-columns:repeat(4,var(--sw));gap:6px;margin:0}
 #gpanel .mk .mk-paint .pal{grid-template-columns:repeat(8,var(--sw))}
 #gpanel .mk .pal button{width:var(--sw);height:var(--sw)}
 #gpanel .mk .pcol>span{color:#5d667a}
 #gpanel .mk label{min-width:0}#gpanel .mk label input{width:100%;box-sizing:border-box;min-width:0}
+#gpanel .mk .mk-note textarea{flex:1;width:100%;box-sizing:border-box;min-height:44px;resize:none;line-height:1.45}
 #gpanel .mk .mk-tools{align-self:center;flex-wrap:nowrap}#gpanel .mk .mk-tools button{white-space:nowrap}
 #gpanel .mk .mk-send{align-self:end;justify-self:stretch;padding:11px 8px;white-space:nowrap;background:#c93a2b}
 #gpanel .mk .mk-msg{min-height:0;margin:0}#gpanel .mk .mk-msg:empty{display:none}
 @media (min-width:760px) and (max-height:640px){#gpanel .maker{padding:16px 24px 18px}#gpanel .maker h3{font-size:28px}#gpanel .maker .mkp{margin-bottom:10px;font-size:13px}#gpanel .mk{--art:224px;--sw:23px;gap:9px 22px}#gpanel .mk .psp canvas{width:36px;height:36px}#gpanel form.mk .psp button{padding:5px 4px}#gpanel form.mk .ptabs button{padding:6px 18px}#gpanel .mk .mk-tools{gap:6px}#gpanel form.mk .mk-tools button{padding:6px 9px}}
-@media (min-width:620px) and (max-height:500px){#gpanel .maker{padding:10px 18px 12px;width:min(860px,100%)}#gpanel .maker h3{font-size:22px;margin-bottom:6px}#gpanel .maker .mkp,#gpanel .mk .pcol>span{display:none}#gpanel .mk{--art:192px;--sw:20px;gap:7px 16px;grid-template-columns:var(--art) minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'art kind name' 'art sp work' 'art c1 email' 'art c2 send' 'paint paint tools' 'msg msg msg'}#gpanel .mk .pal{grid-template-columns:repeat(8,var(--sw))}#gpanel .mk .mk-paint .pal{grid-template-columns:repeat(16,var(--sw))}#gpanel .mk label{gap:2px;font-size:11px}#gpanel .mk label input{padding:5px 10px}#gpanel .mk .mk-send{padding:7px 8px}#gpanel .mk .psp canvas{width:28px;height:28px}}
+@media (min-width:620px) and (max-height:500px){#gpanel .maker{padding:10px 18px 12px;width:min(860px,100%)}#gpanel .maker h3{font-size:22px;margin-bottom:6px}#gpanel .maker .mkp,#gpanel .mk .pcol>span{display:none}#gpanel .mk{--art:192px;--sw:20px;gap:7px 16px;grid-template-columns:var(--art) minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'art kind name' 'art sp work' 'art c1 email' 'art c2 note' 'paint paint send' 'tools tools msg'}#gpanel .mk .pal{grid-template-columns:repeat(8,var(--sw))}#gpanel .mk .mk-paint .pal{grid-template-columns:repeat(16,var(--sw))}#gpanel .mk label{gap:2px;font-size:11px}#gpanel .mk label input,#gpanel .mk label textarea{padding:5px 10px}#gpanel .mk .mk-send{padding:7px 8px}#gpanel .mk .psp canvas{width:28px;height:28px}}
 @media (max-width:759px) and (min-height:501px),(max-width:619px){
 #gpanel .maker{width:min(560px,100%);padding:18px 18px 18px}
 #gpanel .maker h3{font-size:30px}#gpanel .maker .mkp{font-size:13px;margin-bottom:10px}
-#gpanel .mk{--art:224px;gap:11px 18px;grid-template-columns:var(--art) minmax(0,1fr);grid-template-areas:'kind kind' 'sp sp' 'art c1' 'art c2' 'art tools' 'paint paint' 'name work' 'email send' 'msg msg'}
+#gpanel .mk{--art:224px;gap:11px 18px;grid-template-columns:var(--art) minmax(0,1fr);grid-template-areas:'kind kind' 'sp sp' 'art c1' 'art c2' 'art tools' 'paint paint' 'name work' 'email email' 'note note' 'send send' 'msg msg'}
 #gpanel .mk .pal{grid-template-columns:repeat(auto-fill,var(--sw))}#gpanel .mk .pal,#gpanel .mk .pcol{width:100%}#gpanel .mk .mk-paint .pal{grid-template-columns:repeat(16,minmax(0,1fr))}#gpanel .mk .mk-paint .pal button{width:100%}
-#gpanel .mk label input{font-size:16px;padding:8px 10px}}
+#gpanel .mk label input,#gpanel .mk label textarea{font-size:16px;padding:8px 10px}}
 @media (max-width:519px){
 #gpanel .maker{padding:14px 15px 15px}#gpanel .maker h3{font-size:26px}#gpanel .maker .mkp{display:none}
 #gpanel .mk{--art:160px;--sw:25px;gap:9px 13px;margin-top:8px;grid-template-areas:'kind kind' 'sp sp' 'art c1' 'art c2' 'paint paint' 'tools tools' 'nm nm' 'msg msg'}
-#gpanel .mk{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:'kind kind' 'sp sp' 'art c1' 'art c2' 'paint paint' 'tools tools' 'name work' 'email send' 'msg msg'}
+#gpanel .mk{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:'kind kind' 'sp sp' 'art c1' 'art c2' 'paint paint' 'tools tools' 'name work' 'email email' 'note note' 'send send' 'msg msg'}
 #gpanel .mk .pal{grid-template-columns:repeat(4,var(--sw))}#gpanel .mk .mk-paint .pal{grid-template-columns:repeat(8,1fr)}#gpanel .mk .mk-paint .pal button{width:100%}
 #gpanel form.mk .ptabs button{padding:6px 18px}#gpanel form.mk .psp button{padding:5px 2px}#gpanel .mk .psp canvas{width:38px;height:38px}
 #gpanel form.mk .mk-send{font-size:13px}}
-@media (max-width:519px) and (max-height:700px){#gpanel .maker{padding:10px 14px 12px}#gpanel .maker h3{font-size:22px;margin-bottom:0}#gpanel .mk{--sw:22px;--art:136px;gap:7px 12px;margin-top:6px}#gpanel .mk .psp canvas{width:30px;height:30px}#gpanel .mk .mk-paint .pal button{height:20px}#gpanel form.mk .mk-tools button{padding:5px 11px}#gpanel .mk label{gap:2px}#gpanel .mk label input{padding:5px 9px}#gpanel .mk .pcol{gap:3px}#gpanel .mk .pal{gap:5px}}
+@media (max-width:519px) and (max-height:700px){#gpanel .maker{padding:10px 14px 12px}#gpanel .maker h3{font-size:22px;margin-bottom:0}#gpanel .mk{--sw:22px;--art:136px;gap:7px 12px;margin-top:6px}#gpanel .mk .psp canvas{width:30px;height:30px}#gpanel .mk .mk-paint .pal button{height:20px}#gpanel form.mk .mk-tools button{padding:5px 11px}#gpanel .mk label{gap:2px}#gpanel .mk label input,#gpanel .mk label textarea{padding:5px 9px}#gpanel .mk .pcol{gap:3px}#gpanel .mk .pal{gap:5px}}
 
 /* about: quiet text, loud key words, a hand-drawn line under them */
 .techworld .idtext{max-width:none;display:flex;flex-direction:column;justify-content:center;gap:20px;width:100%}
@@ -1699,7 +1707,7 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
     <section class="gs gs2" aria-label="The visitors">
       <div class="gwall" id="gwall" hidden></div>
       <div class="pond" id="pond"><canvas id="pcv" aria-hidden="true"></canvas><canvas id="psv" aria-hidden="true"></canvas><div class="pgrid" aria-hidden="true"></div><canvas id="phv" aria-hidden="true"></canvas><div class="pfl" id="pfl"></div>
-        <div class="pttl"><span>THE POND</span><b>Draw a little creature. It floats here.</b><i id="pcnt"></i></div>
+        <div class="pttl"><span>THE POND</span><b>Draw a little creature.<br>It lives here.</b><i id="pcnt"></i></div>
         <button class="pbtn sp gz" data-act="join" data-gl="Draw" id="pdraw">Draw yours →</button><button type="button" class="wfood pfood" id="pfood" aria-label="Feed the fish"><svg width="14" height="12" viewBox="0 0 14 12" aria-hidden="true"><rect x="1" y="6" width="3" height="3" rx=".8" fill="#e39a45"/><rect x="5" y="2" width="3" height="3" rx=".8" fill="#f5c27a"/><rect x="9" y="5" width="3" height="3" rx=".8" fill="#e39a45"/><rect x="6" y="8" width="2.4" height="2.4" rx=".7" fill="#f5c27a"/></svg>Feed the fish</button><div class="whint phint" role="note" aria-label="In the pond: use Draw yours to add a creature, press and hold on the water to call the fish, scroll up to go back to the map"><span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 11.5 3 9 9.6 2.4a1.2 1.2 0 0 1 1.7 0l.3.3a1.2 1.2 0 0 1 0 1.7L5 11z" stroke-linejoin="round"/></svg><b class="lg">Draw yours to join the pond</b><b class="sm">Draw yours</b></span><i></i><span><svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="1.8" fill="currentColor" stroke="none"/><circle cx="7" cy="7" r="5" opacity=".55"/></svg><b class="lg">Hold to call the fish</b><b class="sm">Hold for fish</b></span><i></i><span><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 12V2M7 2 3.5 5.5M7 2l3.5 3.5"/></svg><b class="lg">Scroll up for the map</b><b class="sm">Swipe up for map</b></span></div></div>
       <button class="ghint gz" data-gl="Up" id="gup">↑ Back to the map</button>
     </section>
@@ -1839,10 +1847,11 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
 <div id="techworld" class="techworld" aria-label="Work">
   <style>
   .techworld .th{background:#fff;transition:background .35s var(--ease),border-color .35s}
-  .techworld .th.scr{background:#fff;border-bottom-color:#dcd9d3}
+  /* white over the orange hero and contact band, orange over everything else */
+  .techworld .th.scr{background:#ef5b3e;border-bottom-color:#d94a2e}
   .skip{position:absolute;left:12px;top:-80px;z-index:60;background:#17121a;color:#fff;padding:12px 20px;border-radius:999px;font-weight:500;text-decoration:none}.skip:focus{top:12px}
   </style>
-  <script>(function(){function u(){var h=document.getElementById('tech');if(!h)return;var o=document.querySelector('#techworld .thero');var past=o?o.getBoundingClientRect().bottom<=h.offsetHeight:(window.scrollY||document.documentElement.scrollTop)>12;h.classList.toggle('scr',past)}addEventListener('resize',u);addEventListener('scroll',u,{passive:true});addEventListener('load',u);setTimeout(u,0)})();</script>
+  <script>(function(){function u(){var h=document.getElementById('tech');if(!h)return;var o=document.querySelector('#techworld .thero');var past=o?o.getBoundingClientRect().bottom<=h.offsetHeight:(window.scrollY||document.documentElement.scrollTop)>12;var c=document.getElementById('t-contact'),b=c&&c.getBoundingClientRect(),onOrange=b&&b.height&&b.top<=h.offsetHeight&&b.bottom>h.offsetHeight;h.classList.toggle('scr',past&&!onOrange)}addEventListener('resize',u);addEventListener('scroll',u,{passive:true});addEventListener('load',u);setTimeout(u,0)})();</script>
   <a class="skip" href="#t-work">Skip to the work</a>
   <header class="th" id="tech">
     <a class="tlogo" href="#tech"><b>Deeksha Goyal</b><span>Visual designer</span></a>
@@ -1893,17 +1902,6 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
     <div class="thead"><h2>Where I’ve <span class="it">worked</span></h2></div>
     <ol class="xp" id="xp"></ol>
   </section>
-  <section class="tcta-band" id="t-contact">
-    <div class="hello"><h2>Something hard to explain? <span class="it">Let’s talk.</span></h2><p>Tell me what your company does, and I’ll help you explain it on screen, in print and at events.</p><p class="open">I’m open to design roles in healthtech, data and AI, and in event, print and packaging design.</p>
-      <div class="mail"><a id="tmail" href="#">email</a><button class="copy" id="tcopy" type="button">Copy email</button></div>
-      <div class="soc"><a href="https://www.linkedin.com/in/deeksha-goyal-a43213222/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.behance.net/deekshagoyal1" target="_blank" rel="noopener">Behance ↗</a><a href="https://www.instagram.com/justdeeksha" target="_blank" rel="noopener">Instagram ↗</a></div></div>
-  </section>
-  <footer class="tfoot"><span>© 2026 Deeksha Goyal</span><a href="#tech">Back to top ↑</a></footer>
-</div>
-<button id="badge" class="wtoggle" aria-label="Switch side: now on Tech" aria-pressed="true"><span class="wt-knob"></span><b class="o1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 15a3.5 3.5 0 0 1-.4-6.98A5 5 0 0 1 14.8 7.4 3.8 3.8 0 0 1 14.5 15Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Daydream</b><b class="o2"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 17 6.5v7L10 17.5 3 13.5v-7ZM3 6.5l7 4 7-4M10 10.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Tech</b></button>
-
-<!-- the star form, opened from the Daydream menu -->
-<div id="skyd" class="techworld" role="dialog" aria-modal="true" aria-labelledby="skyh" data-lenis-prevent>
   <section class="tsec" id="t-sky">
     <button type="button" class="skyx" id="skyx">← Back to the map</button>
     <div class="thead"><h2 id="skyh">You are a <span class="it">star</span></h2></div>
@@ -1915,14 +1913,26 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
         <label>Name<input name="name" maxlength="40" required placeholder="Your name"></label>
         <label>Where you work<input name="work" maxlength="60" placeholder="Company or school"></label>
         <label>Email<input name="email" type="email" maxlength="120" required placeholder="you@company.com"></label>
+        <label>Write me a message (optional)<textarea name="message" maxlength="1500" rows="4" placeholder="Say hello, or tell me what you’re working on"></textarea></label>
         <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <small>Only your name and workplace appear in the sky. Your email stays private, just for me.</small>
+        <small>Only your name and workplace appear in the sky. Your email and message come privately to me.</small>
         <button class="tbtn dark" type="submit">Join the sky</button>
         <div class="skymsg" id="skymsg" role="status"></div>
       </form>
     </div>
     <div class="skycount" id="skycount"></div>
   </section>
+  <section class="tcta-band" id="t-contact">
+    <div class="hello"><h2>Something hard to explain? <span class="it">Let’s talk.</span></h2><p>Tell me what your company does, and I’ll help you explain it on screen, in print and at events.</p><p class="open">I’m open to design roles in healthtech, data and AI, and in event, print and packaging design.</p>
+      <div class="mail"><a id="tmail" href="#">email</a><button class="copy" id="tcopy" type="button">Copy email</button></div>
+      <div class="soc"><a href="https://www.linkedin.com/in/deeksha-goyal-a43213222/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.behance.net/deekshagoyal1" target="_blank" rel="noopener">Behance ↗</a><a href="https://www.instagram.com/justdeeksha" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+  </section>
+  <footer class="tfoot"><span>© 2026 Deeksha Goyal</span><a href="#tech">Back to top ↑</a></footer>
+</div>
+<button id="badge" class="wtoggle" aria-label="Switch side: now on Tech" aria-pressed="true"><span class="wt-knob"></span><b class="o1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 15a3.5 3.5 0 0 1-.4-6.98A5 5 0 0 1 14.8 7.4 3.8 3.8 0 0 1 14.5 15Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Daydream</b><b class="o2"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 17 6.5v7L10 17.5 3 13.5v-7ZM3 6.5l7 4 7-4M10 10.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Tech</b></button>
+
+<!-- the Daydream menu borrows the star section from the Work page and shows it in here -->
+<div id="skyd" class="techworld" role="dialog" aria-modal="true" aria-labelledby="skyh" data-lenis-prevent>
 </div>
 
 <div id="scrim"></div>
@@ -1963,7 +1973,7 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
    photo: a photo of you for the introduction card, for example 'images/deeksha.jpg'.
    ========================================================= */
 const PORTFOLIO = {
-  name: 'Deeksha Goyal', photo: '', email: 'deekshagoyal686@gmail.com', resumePdf: 'Deeksha-Goyal-CV.pdf', /* put the CV file name here, e.g. 'Deeksha-Goyal-CV.pdf', and the Download CV buttons appear */
+  name: 'Deeksha Goyal', photo: '', email: 'deekshagoyal686@gmail.com', inbox: 'https://script.google.com/macros/s/AKfycby8uFVaDk2SdxevmvLLmAIpdcZrcK67rb46eVFsLNITh8WElrPtjn1otr2H3ZuOdPlv/exec', /* the web app link of message-inbox.gs, ends in /exec: sends the star and pond messages */ resumePdf: 'Deeksha-Goyal-CV.pdf', /* put the CV file name here, e.g. 'Deeksha-Goyal-CV.pdf', and the Download CV buttons appear */
   links: { Behance: 'https://www.behance.net/deekshagoyal1', Instagram: 'https://www.instagram.com/justdeeksha', LinkedIn: 'https://www.linkedin.com/in/deeksha-goyal-a43213222/' },
   about: [
     'My practice brings together information and illustration. Companies come to me with a lot to explain: what they do, who it’s for and how the product works. I read all of it, find what matters most, and shape it into graphics, decks and presentations that people understand.',
@@ -2348,13 +2358,13 @@ addEventListener('keydown', e => { if (e.key === 'Escape') { if (drawer.classLis
   const ready = (window.claude && window.claude.use) ? Promise.all([Promise.resolve(window.claude.use('downloads')).catch(() => null), fetch(f).then(x => x.ok ? x.blob() : null).catch(() => null)]) : null;
   const nav = document.querySelector('#tech .tnav'), cta = document.querySelector('.thero .tcta'); nav.insertBefore(mk('tcv', '<span>Download </span>CV'), nav.querySelector('.tbtn')); cta.insertBefore(mk('tbtn', 'Download CV'), cta.lastElementChild); })();
 /* the star form opens over the Daydream side */
-const skyd = $('#skyd'); let skyFrom = null;
-function openStars() { if (skyd.classList.contains('on')) return; skyFrom = document.activeElement; skyd.classList.add('on'); skyd.scrollTop = 0; const g = $('#gal'); if (g) g.inert = true; $('#skyx').focus({ preventScroll: true }); }
-function closeStars() { if (!skyd.classList.contains('on')) return; skyd.classList.remove('on'); const g = $('#gal'); if (g) g.inert = false; if (skyFrom && skyFrom.focus) skyFrom.focus({ preventScroll: true }); }
+const skyd = $('#skyd'), skySec = $('#t-sky'); let skyFrom = null;
+function openStars() { if (skyd.classList.contains('on')) return; skyFrom = document.activeElement; skyd.append(skySec); skyd.classList.add('on'); skyd.scrollTop = 0; const g = $('#gal'); if (g) g.inert = true; $('#skyx').focus({ preventScroll: true }); }
+function closeStars() { if (!skyd.classList.contains('on')) return; skyd.classList.remove('on'); $('#t-contact').before(skySec); const g = $('#gal'); if (g) g.inert = false; if (skyFrom && skyFrom.focus) skyFrom.focus({ preventScroll: true }); }
 $('.skip').addEventListener('click', () => setTimeout(() => $('#t-work').focus({ preventScroll: true }), 60));
 const leaveStars = () => { setHash('top'); closeStars(); };
 $('#skyx').onclick = leaveStars; addEventListener('keydown', e => { if (e.key === 'Escape' && skyd.classList.contains('on')) leaveStars(); });
-function route() { const h = location.hash.replace(/^#/, ''); if (h === 't-sky') { setHash('stars'); return route(); } if (!h || h === 'tech' || h.startsWith('t-') || h.startsWith('work-')) setWorld('tech'); else if (!h.startsWith('p-') && isTech()) setWorld('day'); if (h.startsWith('p-')) openProject(h.slice(2)); else { closeProject(); if (h === 'shop') window.__openLib && window.__openLib(); else window.__closeLib && window.__closeLib(); if (h === 'resume') window.__openResume && window.__openResume(); else window.__closeResume && window.__closeResume(); if (h === 'stars') openStars(); else closeStars(); if (h.startsWith('work-') && window.__workLink) window.__workLink(h); } }
+function route() { const h = location.hash.replace(/^#/, ''); if (!h || h === 'tech' || h.startsWith('t-') || h.startsWith('work-')) setWorld('tech'); else if (!h.startsWith('p-') && isTech()) setWorld('day'); if (h.startsWith('p-')) openProject(h.slice(2)); else { closeProject(); if (h === 'shop') window.__openLib && window.__openLib(); else window.__closeLib && window.__closeLib(); if (h === 'resume') window.__openResume && window.__openResume(); else window.__closeResume && window.__closeResume(); if (h === 'stars') openStars(); else closeStars(); if (h.startsWith('work-') && window.__workLink) window.__workLink(h); } }
 addEventListener('hashchange', route); addEventListener('popstate', route);
 route();
 
@@ -3246,7 +3256,8 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
   function pts(t) { const st = starPts(); return { st, all: dots.map(d => ({ d, x: d.x * W, y: d.y * H })).concat(st) }; }
   function choose(P) {
     const col = PAL[Math.floor(Math.random() * PAL.length)];
-    const o = P.st.length ? P.st[Math.floor(Math.random() * P.st.length)] : P.all[Math.floor(Math.random() * P.all.length)];
+    const mine = fresh && P.st.find(s => s.el.dataset.id === fresh); fresh = null;
+    const o = mine || (P.st.length ? P.st[Math.floor(Math.random() * P.st.length)] : P.all[Math.floor(Math.random() * P.all.length)]);
     const near = P.all.filter(p => p !== o).map(p => [p, Math.hypot(p.x - o.x, p.y - o.y) * (p.star ? .25 : 1) + Math.random() * 60]).sort((a, b) => a[1] - b[1]).slice(0, 4 + Math.floor(Math.random() * 3)).map(a => a[0]);
     return { o, near, col, t0: 0 };
   }
@@ -3270,7 +3281,8 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
   const go = () => { if (!raf) raf = requestAnimationFrame(frame); };
   new IntersectionObserver(es => { vis = es[0].isIntersecting; if (vis) go(); }).observe(field);
   document.addEventListener('visibilitychange', go);
-  document.addEventListener('folks', () => { if (!reduce) nextAt = Math.min(nextAt, performance.now() + 400); });
+  let fresh = null;   /* a star that was just sent draws the next constellation */
+  document.addEventListener('folks', e => { fresh = e.detail || fresh; if (!reduce) nextAt = Math.min(nextAt, performance.now() + 400); });
   if (reduce) { nextAt = 1e9; go(); }
 })();
 
@@ -3279,6 +3291,8 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
   const field = document.getElementById('skyfield'); if (!field) return;
   const form = document.getElementById('skyform'), msg = document.getElementById('skymsg'), cnt = document.getElementById('skycount'), empty = document.getElementById('skyempty');
   const NS = 'http://www.w3.org/2000/svg', LS = 'dg_sky_local_v1';
+  let secret = ''; try { secret = localStorage.getItem('dg_sky_key') || ''; } catch (e) {}
+  if (!secret) { secret = Array.from(crypto.getRandomValues(new Uint8Array(12)), b => b.toString(16).padStart(2, '0')).join(''); try { localStorage.setItem('dg_sky_key', secret); } catch (e) {} }   /* proves a later message comes from the same visitor; never shown to others */
   let stars = new Map(), db = null, myId = null, shared = false;
   const hash = s => { let n = 2166136261; for (let i = 0; i < s.length; i++) { n ^= s.charCodeAt(i); n = Math.imul(n, 16777619); } return (n >>> 0); };
   const clean = (v, m) => String(v == null ? '' : v).replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, m);
@@ -3311,11 +3325,11 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
         const nm = document.createElement('span'); nm.className = 'skl'; const wk = document.createElement('span'); wk.className = 'skw';
         el.append(sw, nm, wk); field.append(el);
       }
-      el.querySelector('.skl').textContent = v.name; el.querySelector('.skw').textContent = v.work ? 'works at ' + v.work : '';
+      el.classList.toggle('mine', id === myId); el.querySelector('.skl').textContent = v.name; el.querySelector('.skw').textContent = v.work ? 'works at ' + v.work : '';
     });
     empty.style.display = stars.size ? 'none' : 'grid';
-    document.dispatchEvent(new CustomEvent('folks'));
-    cnt.textContent = stars.size ? stars.size + (stars.size === 1 ? ' star' : ' stars') + ' in the sky' + (shared ? '' : ' (on this device)') : '';
+    document.dispatchEvent(new CustomEvent('folks', { detail: fresh }));
+    cnt.textContent = stars.size ? stars.size + (stars.size === 1 ? ' star' : ' stars') + ' in the sky' : '';
   }
   const rows = snap => { const out = []; if (snap && snap.docs) snap.docs.forEach(d => out.push([d.id, d.data()])); else if (snap && snap.forEach) snap.forEach(d => out.push([d.id, d.data()])); return out; };
   function setFrom(list) { stars = new Map(); list.forEach(([id, d]) => { if (d && d.name) stars.set(String(id), { name: clean(d.name, 40), work: clean(d.work, 60), art: cleanArt(d.art) }); }); render(); }
@@ -3335,24 +3349,32 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
     } catch (e) { db = null; shared = false; }
     if (!myId) { try { myId = localStorage.getItem('dg_sky_id') || ('v' + Math.random().toString(36).slice(2, 10)); localStorage.setItem('dg_sky_id', myId); } catch (e) { myId = 'v' + Math.random().toString(36).slice(2, 10); } }
     render();
+    if (!db && PORTFOLIO.inbox) try { const out = await (await fetch(PORTFOLIO.inbox, { signal: AbortSignal.timeout(20000) })).json(); if (out.ok) setFrom(out.stars.map(s => [s.id, s])); } catch (e) {}
   })();
-  async function save(name, work, email, art) {
-    art = cleanArt(art);
-    const id = myId || ('v' + Math.random().toString(36).slice(2, 10));
-    if (db && shared) { await db.doc('stars/' + id).set({ name, work, art, t: Date.now() }); await db.doc('starmail/' + id).set({ email, t: Date.now() }); }
+  /* the inbox script emails Deeksha and adds the star to the sky everyone sees; it answers with the star's public id */
+  async function mail(name, work, email, art, message, from) {
+    if (!PORTFOLIO.inbox) throw new Error('PORTFOLIO.inbox is not set');
+    const res = await fetch(PORTFOLIO.inbox, { method: 'POST', body: JSON.stringify({ key: secret, name, work, email, art, message, from }), signal: AbortSignal.timeout(30000) }), out = await res.json();
+    if (!out.ok) throw new Error(out.error || 'not sent'); return out.id;
+  }
+  async function save(name, work, email, art, message, from) {
+    let id = myId || ('v' + Math.random().toString(36).slice(2, 10));
+    art = cleanArt(art) || (stars.get(id) || {}).art || '';   /* sending a star later keeps the creature you drew */
+    if (!(db && shared)) { const pub = await mail(name, work, email, art, message, from); if (pub !== id) { stars.delete(id); id = myId = pub; try { localStorage.setItem('dg_sky_id', id); localStorage.removeItem(LS); } catch (e) {} } }
+    if (db && shared) { await db.doc('stars/' + id).set({ name, work, art, t: Date.now() }); await db.doc('starmail/' + id).set({ email, message, t: Date.now() }); }
     else { saveLocal(id, { name, work, art }); }
     stars.set(id, { name, work, art }); const old = field.querySelector('.sk[data-id="' + CSS.escape(id) + '"]'); if (old) old.remove(); render(id);
     return { id, shared };
   }
-  window.__sky = { save, valid: (name, email) => !name ? 'Add your name so your star has a label.' : (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'That email does not look right.' : ''), clean, get: () => ({ stars: Array.from(stars, ([id, v]) => ({ id, name: v.name, work: v.work, art: v.art || '' })), myId, shared }) };
+  window.__sky = { save, valid: (name, email) => !name ? 'Add your name so your star has a label.' : (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'That email does not look right.' : ''), clean, cleanMsg: v => String(v || '').replace(/[\u0000-\u0008\u000b-\u001f]/g, '').trim().slice(0, 1500), failed: `That didn’t send. Please try again, or write to me at ${PORTFOLIO.email}.`, get: () => ({ stars: Array.from(stars, ([id, v]) => ({ id, name: v.name, work: v.work, art: v.art || '' })), myId, shared }) };
   form.addEventListener('submit', async e => {
     e.preventDefault(); msg.className = 'skymsg'; msg.textContent = '';
     const f = new FormData(form); if (f.get('website')) return;
-    const name = clean(f.get('name'), 40), work = clean(f.get('work'), 60), email = clean(f.get('email'), 120);
+    const name = clean(f.get('name'), 40), work = clean(f.get('work'), 60), email = clean(f.get('email'), 120), message = window.__sky.cleanMsg(f.get('message'));
     const bad = window.__sky.valid(name, email); if (bad) { msg.className = 'skymsg err'; msg.textContent = bad; return; }
-    const btn = form.querySelector('button'); btn.disabled = true;
-    try { const res = await save(name, work, email); msg.textContent = res.shared ? 'Your star is up. Welcome to the sky.' : 'Your star is up on this device. Sign in to Claude to place it in the shared sky.'; form.reset(); }
-    catch (err) { msg.className = 'skymsg err'; msg.textContent = 'Could not save your star just now. Please try again.'; }
+    const btn = form.querySelector('button'); btn.disabled = true; msg.textContent = 'Sending…';
+    try { await save(name, work, email, '', message, 'sky'); msg.textContent = message ? 'Your star is up, and your message is on its way to me.' : 'Your star is up. Welcome to the sky.'; form.reset(); }
+    catch (err) { msg.className = 'skymsg err'; msg.textContent = window.__sky.failed; }
     btn.disabled = false;
   });
 })();
@@ -3763,20 +3785,21 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
     }
     const GR = { dark: '#1f6a37', mid: '#2f8a46', lite: '#62b45a' };
     const D = {
-      cat(g, c1, c2) {
-        Q(g, 182, 214, 244, 210, 232, 150, c1, 22); Q(g, 182, 214, 244, 210, 232, 150, sh(c1, -.2), 6);
-        E(g, 128, 190, 60, 56, lg(g, 100, 130, 160, 246, sh(c1, .12), sh(c1, -.12)));
-        E(g, 128, 202, 32, 38, c2);
-        E(g, 98, 236, 22, 12, sh(c1, .05)); E(g, 158, 236, 22, 12, sh(c1, .05)); [90, 98, 106, 150, 158, 166].forEach(x => Ln(g, x, 232, x, 241, sh(c1, -.35), 2));
-        Pg(g, [[64, 94], [70, 22], [120, 62]], c1); Pg(g, [[192, 94], [186, 22], [136, 62]], c1);
-        Pg(g, [[76, 84], [78, 44], [106, 68]], '#f6a6b8'); Pg(g, [[180, 84], [178, 44], [150, 68]], '#f6a6b8');
-        E(g, 128, 114, 72, 62, lg(g, 70, 60, 190, 170, sh(c1, .15), sh(c1, -.08)));
-        [[128, 56, 128, 78], [108, 60, 112, 80], [148, 60, 144, 80]].forEach(a => Ln(g, a[0], a[1], a[2], a[3], sh(c1, -.35), 5));
-        E(g, 100, 138, 28, 20, c2); E(g, 156, 138, 28, 20, c2);
-        [100, 156].forEach(x => { E(g, x, 110, 15, 17, '#ffffff'); E(g, x, 112, 11, 14, '#4aa860'); E(g, x, 113, 5, 12, '#0e1a10'); C(g, x - 4, 106, 3.4, '#ffffff'); C(g, x + 3, 118, 1.8, '#ffffffaa'); });
-        Pg(g, [[128, 130], [118, 122], [138, 122]], '#e0607a'); Q(g, 128, 130, 128, 140, 116, 144, '#4a2a2a', 3); Q(g, 128, 130, 128, 140, 140, 144, '#4a2a2a', 3);
-        [[92, 134, 36, 124], [92, 140, 34, 140], [94, 146, 40, 156]].forEach(a => Ln(g, a[0], a[1], a[2], a[3], '#fffffff0', 2)); [[164, 134, 220, 124], [164, 140, 222, 140], [162, 146, 216, 156]].forEach(a => Ln(g, a[0], a[1], a[2], a[3], '#fffffff0', 2));
-        E(g, 120, 62, 20, 8, '#ffffff33', -.3);
+      turtle(g, c1, c2) {
+        /* seen from above, swimming up the canvas */
+        [[62, 92, -.75, 44, 17], [194, 92, .75, 44, 17], [76, 196, .7, 28, 14], [180, 196, -.7, 28, 14]].forEach(([x, y, a, rx, ry]) => { E(g, x, y, rx, ry, sh(c2, -.12), a); E(g, x - 2, y - 3, rx * .7, ry * .5, sh(c2, .12), a); });
+        Pg(g, [[118, 214], [138, 214], [128, 246]], sh(c2, -.12));
+        E(g, 128, 40, 25, 30, sh(c2, .04)); E(g, 122, 32, 12, 14, sh(c2, .2)); C(g, 110, 34, 6, '#10201a'); C(g, 146, 34, 6, '#10201a');
+        E(g, 128, 134, 72, 86, sh(c1, -.34)); E(g, 128, 132, 62, 76, c1);
+        [[128, 84], [128, 132], [128, 180], [88, 106], [168, 106], [88, 156], [168, 156]].forEach(([x, y]) => { E(g, x, y, 20, 21, sh(c1, -.3)); E(g, x, y, 14, 15, sh(c1, .14)); E(g, x - 4, y - 5, 6, 6, sh(c1, .4)); });
+      },
+      koi(g, c1, c2) {
+        /* seen from above, swimming up the canvas */
+        Pg(g, [[128, 178], [84, 252], [118, 236], [128, 216], [138, 236], [172, 252]], sh(c2, -.06));
+        E(g, 78, 104, 27, 11, sh(c2, .1), -.6); E(g, 178, 104, 27, 11, sh(c2, .1), .6);
+        g.beginPath(); g.moveTo(128, 6); g.bezierCurveTo(180, 24, 178, 116, 138, 212); g.lineTo(118, 212); g.bezierCurveTo(78, 116, 76, 24, 128, 6); g.fillStyle = c1; g.fill(); g.save(); g.clip();
+        E(g, 112, 46, 30, 22, c2); E(g, 150, 104, 26, 30, c2); E(g, 114, 160, 24, 22, c2); E(g, 168, 90, 14, 100, 'rgba(0,30,40,.2)'); g.restore();
+        C(g, 104, 36, 7, '#14181c'); C(g, 152, 36, 7, '#14181c');
       },
       frog(g, c1, c2) {
         E(g, 54, 210, 40, 24, sh(c1, -.15), .5); E(g, 202, 210, 40, 24, sh(c1, -.15), -.5);
@@ -3799,7 +3822,7 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
         E(g, 80, 86, 16, 9, sh(c1, .14), -.4);
         [[140, 168], [166, 160], [188, 172], [150, 190], [178, 192], [124, 186]].forEach(([x, y]) => Q(g, x - 12, y, x, y + 8, x + 12, y, sh(c1, -.32), 5));
         Pg(g, [[52, 98], [12, 102], [10, 116], [16, 124], [52, 124]], '#f4c430'); Pg(g, [[52, 114], [14, 118], [18, 126], [52, 126]], '#d99a1c');
-        C(g, 82, 94, 7, '#10151a'); C(g, 80, 92, 2.4, '#ffffff');
+        C(g, 88, 96, 10, '#10151a');
       },
       duck0(g, c1, c2) {
         /* side-view duck floating on water, facing left */
@@ -3816,17 +3839,6 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
         Pg(g, [[60, 86], [16, 94], [12, 106], [22, 116], [60, 112]], sh(c2, .1)); Pg(g, [[60, 102], [20, 108], [26, 118], [60, 114]], sh(c2, -.1)); C(g, 30, 98, 2.6, sh(c2, -.45));
         C(g, 76, 84, 7.5, '#10151a'); C(g, 73.5, 81.5, 2.8, '#ffffff'); Q(g, 66, 74, 76, 70, 88, 74, sh(c1, -.4), 2.4);
         E(g, 134, 206, 104, 12, '#7ed3e688'); E(g, 134, 211, 84, 6, '#bff0f899'); [[40, 204, 70, 204], [200, 206, 232, 206]].forEach(a => Ln(g, a[0], a[1], a[2], a[3], '#eafcff88', 3));
-      },
-      bunny(g, c1, c2) {
-        E(g, 98, 56, 24, 60, lg(g, 70, 0, 130, 120, sh(c1, .12), sh(c1, -.1)), -.12); E(g, 158, 56, 24, 60, lg(g, 130, 0, 190, 120, sh(c1, .12), sh(c1, -.1)), .12);
-        E(g, 99, 62, 11, 42, '#f6b0c4', -.12); E(g, 157, 62, 11, 42, '#f6b0c4', .12);
-        E(g, 128, 204, 60, 44, lg(g, 90, 160, 170, 250, sh(c1, .1), sh(c1, -.14))); E(g, 128, 212, 32, 30, c2);
-        E(g, 128, 132, 66, 58, lg(g, 70, 80, 190, 190, sh(c1, .16), sh(c1, -.06)));
-        E(g, 102, 152, 30, 22, c2); E(g, 154, 152, 30, 22, c2);
-        [100, 156].forEach(x => { E(g, x, 124, 9, 13, '#16121a'); C(g, x - 3, 119, 3.4, '#ffffff'); });
-        Pg(g, [[128, 144], [118, 136], [138, 136]], '#e0607a'); Ln(g, 128, 144, 128, 152, '#4a2a2a', 3); Q(g, 128, 152, 122, 158, 114, 154, '#4a2a2a', 3); Q(g, 128, 152, 134, 158, 142, 154, '#4a2a2a', 3);
-        [[94, 148, 44, 142], [94, 154, 44, 158]].forEach(a => Ln(g, a[0], a[1], a[2], a[3], '#ffffffe0', 2)); [[162, 148, 212, 142], [162, 154, 212, 158]].forEach(a => Ln(g, a[0], a[1], a[2], a[3], '#ffffffe0', 2));
-        E(g, 108, 238, 18, 11, c2); E(g, 148, 238, 18, 11, c2); C(g, 98, 98, 8, '#f08fb040'); C(g, 158, 98, 8, '#f08fb040');
       },
       lotus(g, c1, c2) {
         E(g, 128, 232, 108, 22, lg(g, 30, 210, 226, 252, GR.lite, GR.dark)); E(g, 128, 228, 94, 15, lg(g, 30, 210, 226, 252, '#7cc86a', GR.mid));
@@ -3851,17 +3863,18 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
       }
     };
     function quant(px, K) {
-      const u = px.map(p => p.c); const lum = c => c[0] * .3 + c[1] * .59 + c[2] * .11; const sorted = u.slice().sort((a, b) => lum(a) - lum(b)); const cen = []; for (let i = 0; i < K; i++) cen.push(sorted[Math.floor((i + .5) / K * sorted.length)].slice());
+      const u = px.map(p => p.c); const lum = c => c[0] * .3 + c[1] * .59 + c[2] * .11; const sorted = u.slice().sort((a, b) => lum(a) - lum(b)); const cen = []; for (let i = 0; i < K; i++) cen.push(sorted[i ? Math.floor((i + .5) / K * sorted.length) : 0].slice());
       for (let it = 0; it < 7; it++) { const s = cen.map(() => [0, 0, 0, 0]); px.forEach(p => { let b = 0, bd = 1e9; cen.forEach((c, i) => { const d = (c[0] - p.c[0]) ** 2 + (c[1] - p.c[1]) ** 2 + (c[2] - p.c[2]) ** 2; if (d < bd) { bd = d; b = i; } }); p.k = b; s[b][0] += p.c[0]; s[b][1] += p.c[1]; s[b][2] += p.c[2]; s[b][3]++; }); s.forEach((v, i) => { if (v[3]) cen[i] = [v[0] / v[3], v[1] / v[3], v[2] / v[3]]; }); }
       return cen;
     }
+    const KIND = { duck: '#4f86c7', turtle: '#4f86c8', koi: '#4f86c9', frog: '#4f86ca' };   /* the last colour in a drawing says what it is, so the pond knows how it moves */
     function make(name, c1, c2) {
       const S = 32, B = document.createElement('canvas'); B.width = B.height = 256; const g = B.getContext('2d', { willReadFrequently: true }); D[name](g, c1, c2); const d = g.getImageData(0, 0, 256, 256).data;
       const cell = Array(S * S).fill(null);
       for (let sy = 0; sy < S; sy++) for (let sx = 0; sx < S; sx++) { let r = 0, gg = 0, b = 0, a = 0; for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) { const i = ((sy * 8 + y) * 256 + sx * 8 + x) * 4, al = d[i + 3]; r += d[i] * al; gg += d[i + 1] * al; b += d[i + 2] * al; a += al; } if (a > 64 * 255 * .5) cell[sy * S + sx] = [r / a, gg / a, b / a]; }
-      const px = []; cell.forEach((c, i) => { if (!c) return; const x = i % S, y = (i / S) | 0, edge = [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => { const xx = x + dx, yy = y + dy; return xx < 0 || yy < 0 || xx >= S || yy >= S || !cell[yy * S + xx]; }); px.push({ i, c: edge ? rgb(mixh(hex(c), '#24122a', name === 'duck' ? .2 : .5)) : c }); });
+      const px = []; cell.forEach((c, i) => { if (!c) return; const x = i % S, y = (i / S) | 0, edge = [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => { const xx = x + dx, yy = y + dy; return xx < 0 || yy < 0 || xx >= S || yy >= S || !cell[yy * S + xx]; }); px.push({ i, c: edge ? rgb(mixh(hex(c), '#0a2a30', .3)) : c }); });
       const cen = quant(px, 12), grid = Array(S * S).fill('.'); px.forEach(p => { grid[p.i] = p.k.toString(16); });
-      const pal = cen.map(hex).concat(['#ffffff', '#f08fb0', '#f2d14a', name === 'duck' ? '#4f86c7' : '#4f86c6']);
+      const pal = cen.map(hex).concat(['#ffffff', '#f08fb0', '#f2d14a', KIND[name] || '#4f86c6']);
       return { pal, grid: grid.join('') };
     }
     const enc = s => s.pal.map(h => h.slice(1)).join('') + '|' + s.grid;
@@ -3876,7 +3889,7 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
       for (let i = 0; i < S * S; i++) { const ch = sp.grid[i]; if (ch === '.') continue; const col = rgb(sp.pal[parseInt(ch, 16)] || '#000000'); im.data.set([col[0], col[1], col[2], 255], i * 4); si.data.set([4, 14, 18, 80], i * 4); }
       g.putImageData(im, 0, 0); sg.putImageData(si, 0, 0); return { c, sh: sc, S };
     }
-    return { make, enc, parse, canvasOf, names: Object.keys(D).filter(k => k !== 'duck0') };
+    return { make, enc, parse, canvasOf, KIND, names: Object.keys(D).filter(k => k !== 'duck0') };
   })();
 
   /* ---------- pixel pond ---------- */
@@ -4039,13 +4052,15 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
       weeds.forEach(w => { for (let j = 0; j < w.len; j++) { ctx.fillStyle = w.c; ctx.fillRect(Math.round(w.fx * W + Math.sin(t * .9 + w.ph + j * .22) * (1 + j * .12)), H - 1 - j, 1, 1); if (j % 4 === 2) ctx.fillRect(Math.round(w.fx * W + Math.sin(t * .9 + w.ph + j * .22) * (1 + j * .12)) + 1, H - 1 - j, 1, 1); } });
       ctx.fillStyle = 'rgba(8,52,62,.3)'; ctx.fillRect(0, 0, W, H);
     }
+    function padAt(cx, cy, r, notch) {
+      disc(cx + 2, cy + 3, r, 'rgba(0,12,14,.3)'); const Rr = Math.ceil(r);
+      for (let dy = -Rr; dy <= Rr; dy++) for (let dx = -Rr; dx <= Rr; dx++) { const q = dx * dx + dy * dy; if (q > r * r) continue; const a = Math.atan2(dy, dx); let da = Math.abs(((a - notch + 9.42) % 6.283) - 3.1416); if (da > 3.1416 - .22 && q > 2) continue;
+        const vein = Math.abs(Math.sin((a - notch) * 3.5)) < .1; ctx.fillStyle = q > (r - 1.6) * (r - 1.6) ? '#1f6a37' : vein ? '#277a3f' : (((dx + dy) & 3) === 0 ? '#3fa458' : '#37984f'); ctx.fillRect(Math.round(cx + dx), Math.round(cy + dy), 1, 1); }
+    }
     function lily(t) {
       pads.forEach((p, i) => { if (TL ? i % 3 : i % 2) return;
         const cx = p.fx * W + Math.sin(t * .35 + p.ph) * 1.6, cy = p.fy * H + Math.cos(t * .3 + p.ph) * 1.2, r = p.r;
-        disc(cx + 2, cy + 3, r, 'rgba(0,12,14,.3)');
-        ctx.fillStyle = '#2f8a46'; const Rr = Math.ceil(r);
-        for (let dy = -Rr; dy <= Rr; dy++) for (let dx = -Rr; dx <= Rr; dx++) { const q = dx * dx + dy * dy; if (q > r * r) continue; const a = Math.atan2(dy, dx); let da = Math.abs(((a - p.n + 9.42) % 6.283) - 3.1416); if (da > 3.1416 - .22 && q > 2) continue;
-          const vein = Math.abs(Math.sin((a - p.n) * 3.5)) < .1; ctx.fillStyle = q > (r - 1.6) * (r - 1.6) ? '#1f6a37' : vein ? '#277a3f' : (((dx + dy) & 3) === 0 ? '#3fa458' : '#37984f'); ctx.fillRect(Math.round(cx + dx), Math.round(cy + dy), 1, 1); }
+        padAt(cx, cy, r, p.n);
         if ((TL || !FC.hero) && (p.fl || i % 2 === 0) && r >= 6.2) { const R_ = Math.max(3, Math.round(r * .55)), ox_ = Math.round(Math.cos(p.ph) * r * .18), oy_ = Math.round(Math.sin(p.ph) * r * .15), fx_ = Math.round(cx) + ox_, fy_ = Math.round(cy) + oy_;
           for (let dy = -R_; dy <= R_; dy++) for (let dx = -R_; dx <= R_; dx++) { const q = Math.hypot(dx, dy * 1.1), h = Math.sin(dx * 12.9898 + dy * 78.233 + i * 3.7) * 43758.5453, n = h - Math.floor(h); if (q > R_ * (.62 + .38 * n)) continue; if ((cx + ox_ + dx - cx) ** 2 + (cy + oy_ + dy - cy) ** 2 > (r - 2.4) ** 2) continue;
             ctx.fillStyle = n > .72 ? '#fde3ec' : n > .36 ? '#f7bfd2' : n > .12 ? '#f08fb0' : '#e27aa0'; ctx.fillRect(fx_ + dx, fy_ + dy, 1, 1); } }
@@ -4082,32 +4097,65 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
     }
     function folkSprite(f) {
       if (f._sp) return f._sp; let sp = SPR.parse(f.art);
-      if (!sp) { const r = rg(hs(f.id + 'art')), names = SPR.names, nm = names[Math.floor(r() * names.length)], A = ['#f2a050', '#ece6dc', '#8a8f9a', '#f2d14a', '#6ec36a', '#f08fb0', '#4f86c6', '#8a6fc7', '#e0463a', '#ffffff'], B = ['#fff3e0', '#f2d14a', '#ffffff', '#f2882a', '#8a4a2a']; const c1 = A[Math.floor(r() * A.length)], c2 = B[Math.floor(r() * B.length)]; sp = SPR.parse(SPR.enc(SPR.make(nm, nm === 'frog' ? '#6ec36a' : c1, c2))); }
-      if (sp && sp.S === 32 && sp.pal[15] !== '#4f86c7') { const m0 = folkSprite.m0 || (folkSprite.m0 = SPR.make('duck0', '#4f86c6', '#f2d14a').grid); let i_ = 0, u_ = 0; const cnt = {}; for (let i = 0; i < 1024; i++) { const a1 = sp.grid[i] !== '.', b1 = m0[i] !== '.'; if (a1 && b1) i_++; if (a1 || b1) u_++; if (a1) cnt[sp.grid[i]] = (cnt[sp.grid[i]] || 0) + 1; }
+      if (!sp) { const r = rg(hs(f.id + 'art')), names = SPR.names, nm = names[Math.floor(r() * names.length)], A = ['#f2a050', '#ece6dc', '#8a8f9a', '#f2d14a', '#6ec36a', '#f08fb0', '#4f86c6', '#8a6fc7', '#e0463a', '#ffffff'], B = ['#fff3e0', '#f2d14a', '#ffffff', '#f2882a', '#8a4a2a']; const c1 = A[Math.floor(r() * A.length)], c2 = B[Math.floor(r() * B.length)]; sp = SPR.parse(SPR.enc(SPR.make(nm, ({ frog: '#6ec36a', duck: '#f2d14a', turtle: '#a0643c' })[nm] || c1, nm === 'turtle' ? '#6ec36a' : nm === 'koi' ? '#ee5a4a' : c2))); }
+      if (sp && sp.S === 32 && sp.pal[15] === '#4f86c6') { const m0 = folkSprite.m0 || (folkSprite.m0 = SPR.make('duck0', '#4f86c6', '#f2d14a').grid); let i_ = 0, u_ = 0; const cnt = {}; for (let i = 0; i < 1024; i++) { const a1 = sp.grid[i] !== '.', b1 = m0[i] !== '.'; if (a1 && b1) i_++; if (a1 || b1) u_++; if (a1) cnt[sp.grid[i]] = (cnt[sp.grid[i]] || 0) + 1; }
         if (u_ && i_ / u_ > .72) { const top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 3).map(k => sp.pal[parseInt(k, 16)]), lum = h => { const c = parseInt(h.slice(1), 16); return ((c >> 16) & 255) * .3 + ((c >> 8) & 255) * .59 + (c & 255) * .11; }; const sat = h => { const c = parseInt(h.slice(1), 16), r = (c >> 16) & 255, g = (c >> 8) & 255, b = c & 255; return Math.max(r, g, b) - Math.min(r, g, b); }, c1 = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 5).map(k => sp.pal[parseInt(k, 16)]).sort((a, b) => sat(b) - sat(a))[0] || '#4f86c6'; sp = SPR.parse(SPR.enc(SPR.make('duck', c1, '#f2d14a'))); } }
-      const out = SPR.canvasOf(sp); out.surf = sp.pal && sp.pal[15] === '#4f86c7'; return f._sp = out;
+      const mark = sp.S === 32 && sp.pal[15], kind = Object.keys(SPR.KIND).find(k => SPR.KIND[k] === mark) || 'flower';
+      const S = sp.S, rgbOf = sp.pal.map(hx), box = [S, S, 0, 0]; for (let i = 0; i < S * S; i++) if (sp.grid[i] !== '.') { const x = i % S, y = (i / S) | 0; box[0] = Math.min(box[0], x); box[1] = Math.min(box[1], y); box[2] = Math.max(box[2], x); box[3] = Math.max(box[3], y); }
+      return f._sp = { S, kind, rgbOf, box, at: (x, y) => x < 0 || y < 0 || x >= S || y >= S || sp.grid[y * S + x] === '.' ? -1 : parseInt(sp.grid[y * S + x], 16) };
     }
-    const uwc = document.createElement('canvas'); uwc.width = uwc.height = 32; const uwg = uwc.getContext('2d');
-    function uw(sp, x, y, t, ph) {
-      const S = sp.S; if (uwc.width !== S) uwc.width = uwc.height = S;
-      /* murky shadow far below, then the sprite itself tinted by the water and wobbled by ripples */
-      hc.globalAlpha = .55; hc.drawImage(sp.sh, x + 4, y + 8); hc.globalAlpha = 1;
-      uwg.clearRect(0, 0, S, S); uwg.globalCompositeOperation = 'source-over'; uwg.drawImage(sp.c, 0, 0);
-      uwg.globalCompositeOperation = 'source-atop'; const g2 = uwg.createLinearGradient(0, 0, 0, S); g2.addColorStop(0, 'rgba(60,170,170,.14)'); g2.addColorStop(1, 'rgba(8,60,80,.34)'); uwg.fillStyle = g2; uwg.fillRect(0, 0, S, S);
-      uwg.globalCompositeOperation = 'source-over';
-      hc.globalAlpha = .9;
-      for (let r = 0; r < S; r++) { const o = Math.round(Math.sin(t * 2.1 + r * .55 + ph) * 1.1 + Math.sin(t * .9 + r * .2) * .6); hc.drawImage(uwc, 0, r, S, 1, x + o, y + r, S, 1); }
-      hc.globalAlpha = 1;
+    /* a visitor's drawing resampled to n pond cells across: each cell takes the colour that fills most of it, with small dark or bright details (eyes) favoured */
+    function shrink(sp, n) {
+      if (sp.small && sp.small.n === n) return sp.small; const [x0, y0, x1, y1] = sp.box, k = Math.max(x1 - x0 + 1, y1 - y0 + 1) / n, w = Math.max(1, Math.round((x1 - x0 + 1) / k)), h = Math.max(1, Math.round((y1 - y0 + 1) / k)), px = [];
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const c = {}; let full = 0; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { const v = sp.at(Math.floor(x0 + (x + (i + .5) / 4) * k), Math.floor(y0 + (y + (j + .5) / 4) * k)); if (v < 0) continue; full++; const q = sp.rgbOf[v], l = q[0] * .3 + q[1] * .59 + q[2] * .11; c[v] = (c[v] || 0) + (l < 60 ? 2.4 : l > 245 ? 1.3 : 1); } if (full >= 8) px.push([x, y, sp.rgbOf[+Object.keys(c).sort((a, b) => c[b] - c[a])[0]]]); }
+      return sp.small = { n, w, h, px };
+    }
+    const cell = (x, y, c) => { ctx.fillStyle = Array.isArray(c) ? `rgb(${c})` : c; ctx.fillRect(Math.round(x), Math.round(y), 1, 1); };
+    const ringAt = (x, y, rx, ry, a) => { ctx.fillStyle = `rgba(200,245,236,${a.toFixed(3)})`; const n = Math.ceil(rx * 4); for (let i = 0; i < n; i++) { const an = i / n * 6.2832; ctx.fillRect(Math.round(x + Math.cos(an) * rx), Math.round(y + Math.sin(an) * ry), 1, 1); } };
+    const WATER = [14, 74, 84], PH = () => W < 140 ? .8 : 1;   /* a little smaller on phones */
+    /* where a visitor's creature is, in pond cells: swimmers roam and turn, everything else drifts */
+    function folkAt(f, t) { const k = folkSprite(f).kind, swim = k === 'koi' || k === 'turtle', m = W < 140 ? .5 : 1, ax = (swim ? 20 : k === 'duck' ? 10 : 2) * m, ay = (swim ? 11 : k === 'duck' ? 3 : 1.4) * m, w = f.sp * (k === 'turtle' ? .6 : k === 'koi' ? 1 : .8), a = t * w + f.ph, b = a * 1.37 + 1;
+      return { k, x: f.fx * W + Math.sin(a) * ax, y: f.fy * H + Math.sin(b) * ay, dx: Math.cos(a) * ax, dy: Math.cos(b) * ay * 1.37 }; }
+    /* koi and turtles: under the surface, tinted by the water, turning the way they swim */
+    function drawUnder(f, t) {
+      const sp = folkSprite(f), q = folkAt(f, t), koi = q.k === 'koi', L = (koi ? 27 : 23) * PH(), k = 32 / L, a = Math.atan2(q.dy, q.dx) + 1.5708, cs = Math.cos(a), sn = Math.sin(a), R_ = Math.ceil(L * .72), beat = Math.sin(t * 2.4 + f.ph), body = [];
+      for (let y = -R_; y <= R_; y++) for (let x = -R_; x <= R_; x++) { let u = (x * cs + y * sn) * k, v = (-x * sn + y * cs) * k;
+        if (koi) u += Math.sin(t * 4.5 + f.ph - v * .2) * Math.max(0, (v + 10) / 26) * 3.2; else if (Math.abs(u) > 8.5) v += beat * 2;
+        const c = sp.at(Math.floor(u + 16), Math.floor(v + 16)); if (c >= 0) body.push([x, y, sp.rgbOf[c]]); }
+      ctx.fillStyle = 'rgba(0,12,14,.3)'; body.forEach(([x, y]) => ctx.fillRect(Math.round(q.x + x + 3), Math.round(q.y + y + 4), 1, 1));
+      body.forEach(([x, y, c]) => { const X = Math.round(q.x) + x, Y = Math.round(q.y) + y, sun = Math.sin(X * .23 + t * .9) + Math.sin(Y * .31 - t * .7) > 1.35; cell(X, Y, sun ? mixc(c, [190, 240, 230], .22) : mixc(c, WATER, ((X + Y) & 3) === 0 ? .26 : .16)); });
+      f.at = [q.x, q.y - L * .55];
+    }
+    /* ducks sit in the water: rings, a rippling reflection and a wet edge */
+    function drawFloat(f, t) {
+      const sp = folkSprite(f), q = folkAt(f, t), s = shrink(sp, Math.round(21 * PH())), right = q.dx > 0, x0 = Math.round(q.x - s.w / 2), base = Math.round(q.y + s.h / 2), y0 = base - s.h + 2 + Math.round(Math.sin(t * 1.6 + f.ph) * .6), X = x => x0 + (right ? s.w - 1 - x : x);
+      for (let k = 0; k < 3; k++) { const u = (t * .22 + f.ph + k / 3) % 1; ringAt(q.x, base - 1, s.w * .5 + u * 13, 3 + u * 6, .5 * (1 - u)); }
+      ctx.fillStyle = 'rgba(0,12,14,.3)'; for (let y = -2; y <= 3; y++) { const hw = Math.round(s.w * .52 * Math.sqrt(1 - (y / 4) ** 2)); ctx.fillRect(Math.round(q.x) - hw + 2, base + y, hw * 2, 1); }
+      s.px.forEach(([x, y, c]) => { const d = s.h - 1 - y; if (d < 3 || d > 14 || (d & 1 && (x + d) % 3 === 0)) return; ctx.fillStyle = `rgba(${c[0]},${c[1]},${c[2]},${(.34 * (1 - d / 15)).toFixed(3)})`; ctx.fillRect(X(x) + Math.round(Math.sin(t * 2.6 + d * .9) * 1.2), base + Math.round(d * .7) - 1, 1, 1); });
+      s.px.forEach(([x, y, c]) => { if (y >= s.h - 2) return; cell(X(x), y0 + y, y >= s.h - 4 ? mixc(c, WATER, .42) : c); });
+      const wl = s.px.filter(p => p[1] === s.h - 3); if (wl.length) { const a = Math.min(...wl.map(p => X(p[0]))), b = Math.max(...wl.map(p => X(p[0]))); for (let x = a - 1; x <= b + 1; x++) if (Math.sin(x * 1.3 + t * 3) > -.3) cell(x, y0 + s.h - 2, 'rgba(214,250,242,.7)'); }
+      f.at = [q.x, y0 - 1];
+    }
+    /* frogs and flowers each get a lily pad of their own */
+    function drawOnPad(f, t) {
+      const sp = folkSprite(f), q = folkAt(f, t), frog = q.k === 'frog', s = shrink(sp, Math.round((frog ? 17 : 14) * PH())), r = (frog ? 12 : 10.5) * PH(), x0 = Math.round(q.x - s.w / 2), y0 = Math.round(q.y) - (frog ? s.h - 6 : Math.round(s.h / 2));
+      const u = (t * .16 + f.ph) % 1; ringAt(q.x, q.y, r + u * 6, r + u * 6, .26 * (1 - u)); padAt(Math.round(q.x), Math.round(q.y), r, f.ph);
+      ctx.fillStyle = 'rgba(4,34,22,.42)'; if (frog) { for (let y = -2; y <= 2; y++) { const hw = Math.round(s.w * .54 * Math.sqrt(1 - (y / 3) ** 2)); ctx.fillRect(Math.round(q.x) - hw + 1, y0 + s.h - 1 + y, hw * 2, 1); } } else s.px.forEach(([x, y]) => ctx.fillRect(x0 + x + 1, y0 + y + 2, 1, 1));
+      if (frog) { ctx.fillStyle = '#0f4a2a'; s.px.forEach(([x, y]) => ctx.fillRect(x0 + x - 1, y0 + y, 3, 1)); s.px.forEach(([x, y]) => ctx.fillRect(x0 + x, y0 + y - 1, 1, 3)); }
+      const puff = frog && Math.sin(t * 1.7 + f.ph) > .55 ? 1 : 0; s.px.forEach(([x, y, c]) => cell(x0 + x, y0 + y - (puff && y < s.h * .55 ? 1 : 0), frog ? mixc(c, [225, 255, 170], .16) : c)); if (puff) s.px.forEach(([x, y, c]) => { if (y === Math.ceil(s.h * .55) - 1) cell(x0 + x, y0 + y, c); });
+      f.at = [q.x, Math.min(y0, Math.round(q.y - r)) - 1];
+    }
+    const isUnder = f => { const k = folkSprite(f).kind; return k === 'koi' || k === 'turtle'; };
+    function folksUnder(t) { folks.forEach(f => { if (isUnder(f)) drawUnder(f, t); }); }
+    function folksTop(t) {
+      folks.filter(f => !isUnder(f)).sort((a, b) => a.fy - b.fy).forEach(f => folkSprite(f).kind === 'duck' ? drawFloat(f, t) : drawOnPad(f, t));
+      folks.forEach(f => { const e = els.get(f.id); if (e && f.at) e.style.transform = `translate(${(f.at[0] * cw - 12 * cw).toFixed(1)}px,${(f.at[1] * chh).toFixed(1)}px)`; });
     }
     function hires(t, tile) {
       if (!tile) hc.clearRect(0, 0, WH, HH);
       pads.forEach((p, i) => { if (tile || !FC.hero) return; if (!p.fl || !lotusSp || p.r < 6.2) return;
         if (tile && window.__flagPos && window.__flagPos.length) { const sx_ = (p.fx * W + TL[0] - FC.fx) * cw, sy_ = (p.fy * H + TL[1] - FC.fy) * chh; if (window.__flagPos.some(l => Math.abs(sx_ - l[0]) < 150 && Math.abs(sy_ - l[1]) < 90)) return; }
         const cx = (p.fx * W + Math.sin(t * .35 + p.ph) * 1.6) * K, cy = (p.fy * H + Math.cos(t * .3 + p.ph) * 1.2) * K, ls = lotusSp, lx = Math.round(cx - ls.S / 2), ly = Math.round(cy - ls.S * .62 + Math.sin(t * .8 + p.ph) * .8); hc.drawImage(ls.sh, lx + 2, ly + 3); hc.drawImage(ls.c, lx, ly); });
-      if (!tile) folks.forEach(f => { const sp = folkSprite(f), bx = (f.fx * W + Math.sin(t * f.sp + f.ph) * f.am) * K, by = (f.fy * H + Math.cos(t * f.sp * .8 + f.ph) * f.am * .55) * K, x = Math.round(bx - sp.S / 2), y = Math.round(by - sp.S / 2 + Math.sin(t * 1.1 + f.ph) * 1.2);
-        if (sp.surf) { const cxr = x + sp.S / 2, cyr = y + sp.S * .8; for (let k = 0; k < 3; k++) { const u = ((t * .35 + f.ph * .1 + k / 3) % 1), rx = 6 + u * sp.S * 1.6, ry = rx * .5, n = Math.ceil(rx * 3); hc.fillStyle = `rgba(160,240,250,${(.9 * (1 - u)).toFixed(3)})`; for (let i = 0; i < n; i++) { const an = i / n * 6.2832; hc.fillRect(Math.round(cxr + Math.cos(an) * rx), Math.round(cyr + Math.sin(an) * ry), 2, 1); } }
-          const yy = y + Math.round(Math.sin(t * 2 + f.ph) * .8), right = Math.cos(t * f.sp + f.ph) > 0; hc.globalAlpha = .5; hc.drawImage(sp.sh, x + 2, yy + 3); hc.globalAlpha = 1; hc.save(); if (right) { hc.translate(x * 2 + sp.S, 0); hc.scale(-1, 1); } hc.drawImage(sp.c, x, yy); hc.restore(); hc.fillStyle = 'rgba(200,245,236,.35)'; hc.fillRect(x + 4, yy + sp.S - 4, sp.S - 8, 1); } else uw(sp, x, y, t, f.ph);
-        const e = els.get(f.id); if (e) e.style.transform = `translate(${(x * P).toFixed(1)}px,${(y * P).toFixed(1)}px)`; });
     }
     function rip(now) {
       ripples = ripples.filter(r => now - r.t < 1600);
@@ -4116,7 +4164,7 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
     function frame(now) {
       requestAnimationFrame(frame);
       if (!W || document.hidden || !gal.classList.contains('sec1')) return; if (now - last < (window.__wdrag ? 66 : 33) && !still) return; last = now;
-      const t = reduce() ? 8 : now / 1000; FL = PONDF; FC.hero = 0; FC.fx = 0; FC.fy = 0; CAMC = [0, 0]; water.hero = 0; water(t); under(t); FC.heads.length = 0; fcStep(performance.now(), t, [[0, 0, 'w']]); TL = [0, 0]; TI = 'w'; fish(t); TL = null; fcDraw(performance.now()); floaters(t); lily(t); rip(now); willowDraw(t); hires(t); if (!gal.classList.contains('sec1') && window.__mirror) window.__mirror(cv, hv, cw, chh);
+      const t = reduce() ? 8 : now / 1000; FL = PONDF; FC.hero = 0; FC.fx = 0; FC.fy = 0; CAMC = [0, 0]; water.hero = 0; water(t); under(t); FC.heads.length = 0; fcStep(performance.now(), t, [[0, 0, 'w']]); TL = [0, 0]; TI = 'w'; fish(t); TL = null; fcDraw(performance.now()); folksUnder(t); floaters(t); lily(t); folksTop(t); rip(now); willowDraw(t); hires(t); if (!gal.classList.contains('sec1') && window.__mirror) window.__mirror(cv, hv, cw, chh);
     }
     window.__pondTick = (now, ox, oy) => {
       if (!W) return null; const t = reduce() ? 8 : now / 1000, ix = Math.floor(ox), iy = Math.floor(oy); water.hero = 1; water(t, ix, iy);
@@ -4129,15 +4177,16 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
       fcStep(performance.now(), t, [hq]);
       for (const [a, b, id] of tiles) { ctx.save(); ctx.translate(a, b); TL = [a, b]; TI = id; under(t); floaters(t); lily(t); ctx.restore(); hc.save(); hc.translate(a * K, b * K); hires(t, 1); hc.restore(); TL = null; }
       ctx.save(); ctx.translate(-ix, -iy); TL = [0, 0]; TI = 'w'; fish(t); TL = null; fcDraw(performance.now()); ctx.restore();
-      if (window.__mirror) window.__mirror(cv, hv, cw, chh); return { fx: ox - ix, fy: oy - iy, cw, chh };
+      if (window.__mirror) window.__mirror(cv, hv, cw, chh); return { ix, iy, fx: ox - ix, fy: oy - iy, cw, chh };
     };
     function sync() {
       const S = window.__sky && window.__sky.get(); if (!S) return; const list = S.stars.slice(-48), ids = new Set(list.map(v => v.id));
       els.forEach((e, id) => { if (!ids.has(id)) { e.remove(); els.delete(id); } });
-      folks = list.map(v => { const r = rg(hs(v.id + 'pond')), old = folks.find(o => o.id === v.id); return { _sp: old && old.art === (v.art || '') ? old._sp : null, id: v.id, art: v.art || '', name: v.name, work: v.work, mine: v.id === S.myId, fx: .1 + r() * .8, fy: .3 + r() * .42, sp: .18 + r() * .22, ph: r() * 6.28, am: 4 + r() * 9, x: 0, y: 0 }; });
+      folks = list.map(v => { const r = rg(hs(v.id + 'pond')), old = folks.find(o => o.id === v.id); return { _sp: old && old.art === (v.art || '') ? old._sp : null, id: v.id, art: v.art || '', name: v.name, work: v.work, mine: v.id === S.myId, fx: 0, fy: 0, r, sp: .18 + r() * .22, ph: r() * 6.28 }; });
+      const taken = pads.filter((p, i) => i % 2 === 0).map(p => [p.fx * W, p.fy * H]); folks.forEach(f => { let best = -1; for (let i = 0; i < 30; i++) { const x = .13 + f.r() * .74, y = .2 + f.r() * .6; if (Math.abs(x - .5) < (W < 140 ? .5 : .24) && (y < .36 || y > .7)) continue; const d = Math.min(1e6, ...taken.map(q => Math.hypot(q[0] - x * W, q[1] - y * H))); if (d > best) { best = d; f.fx = x; f.fy = y; } } if (best < 0) { f.fx = .5; f.fy = .5; } taken.push([f.fx * W, f.fy * H]); });
       folks.forEach(f => { let e = els.get(f.id); if (!e) { e = document.createElement('div'); e.className = 'pf'; e.innerHTML = '<span></span>'; fl.append(e); els.set(f.id, e); }
-        e.style.width = 32 * P + 'px'; e.style.height = 32 * P + 'px'; const sp = e.firstChild; sp.textContent = f.name + (f.mine ? ' · you' : ''); sp.innerHTML += f.work ? '<small>works at ' + esc(f.work) + '</small>' : ''; });
-      cnt.textContent = folks.length ? folks.length + (folks.length === 1 ? ' creature' : ' creatures') + ' floating' : 'be the first to float one';
+        e.style.width = 24 * cw + 'px'; e.style.height = 24 * chh + 'px'; const sp = e.firstChild; sp.textContent = f.name + (f.mine ? ' · you' : ''); sp.innerHTML += f.work ? '<small>works at ' + esc(f.work) + '</small>' : ''; });
+      cnt.textContent = folks.length ? folks.length + (folks.length === 1 ? ' creature' : ' creatures') + ' in the pond' : 'be the first to add one';
       if (reduce()) { still = true; requestAnimationFrame(() => { last = 0; still = false; }); }
     }
     window.__pondSync = sync;
@@ -4154,18 +4203,19 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
     /* ---- creator in the panel: pick animal or flower, get a detailed pixel version, tweak it ---- */
     window.__initDraw = function () {
       const c = document.getElementById('pdc'); if (!c) return; const g = c.getContext('2d'), out = document.getElementById('partf');
-      const SP = { animal: [['cat', 'Cat'], ['frog', 'Frog'], ['duck', 'Duck'], ['bunny', 'Bunny']], flower: [['lotus', 'Lotus'], ['daisy', 'Daisy'], ['blossom', 'Blossom'], ['sunflower', 'Sunflower']] };
-      const MAINC = { animal: ['#f2a050', '#ece6dc', '#8a8f9a', '#5a4a3f', '#f2d14a', '#6ec36a', '#f08fb0', '#4f86c6'], flower: ['#f08fb0', '#ffffff', '#f2d14a', '#e0463a', '#8a6fc7', '#f2a050', '#4f86c6', '#ee7aa8'] };
+      const SP = { animal: [['frog', 'Frog'], ['duck', 'Duck'], ['turtle', 'Turtle'], ['koi', 'Koi']], flower: [['lotus', 'Lotus'], ['daisy', 'Daisy'], ['blossom', 'Blossom'], ['sunflower', 'Sunflower']] };
+      const MAINC = { animal: ['#f2a050', '#ece6dc', '#8a8f9a', '#a0643c', '#f2d14a', '#6ec36a', '#f08fb0', '#4f86c6'], flower: ['#f08fb0', '#ffffff', '#f2d14a', '#e0463a', '#8a6fc7', '#f2a050', '#4f86c6', '#ee7aa8'] };
       const ACCC = { animal: ['#ffffff', '#f6d9c0', '#2b2b2b', '#f08fb0', '#ee5a4a', '#8a6fc7', '#f2d14a', '#f2882a'], flower: ['#f2d14a', '#f2a050', '#8a4a2a', '#ffffff', '#6ec36a', '#e0463a', '#2b2b2b', '#4f86c6'] };
+      const START = { frog: ['#6ec36a', '#f6d9c0'], duck: ['#f2d14a', '#f2882a'], turtle: ['#a0643c', '#6ec36a'], koi: ['#ece6dc', '#ee5a4a'] };
       let kind = 'flower', sp = 'lotus', c1 = MAINC.flower[0], c2 = ACCC.flower[0], grid = Array(1024).fill('.'), pal = [], cur = 1, erase = false, mirror = false, down = false, lx = -1, ly = -1;
       const $ = id => document.getElementById(id);
       const swatches = (host, list, get, set) => { host.innerHTML = ''; list.forEach(col => { const b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', col); b.setAttribute('aria-label', col); if (get() === col) b.className = 'on'; b.onclick = () => { set(col); swatches(host, list, get, set); rebuild(); }; host.append(b); }); };
       const draw = () => { g.clearRect(0, 0, 32, 32); for (let i = 0; i < 1024; i++) { if (grid[i] === '.') continue; g.fillStyle = pal[parseInt(grid[i], 16)]; g.fillRect(i % 32, (i / 32) | 0, 1, 1); } out.value = pal.map(h => h.slice(1)).join('') + '|' + grid.join(''); };
       const palUI = () => { const h = $('ppal'); h.innerHTML = ''; pal.forEach((col, i) => { const b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', col); b.setAttribute('aria-label', 'Paint colour ' + (i + 1)); if (i === cur && !erase) b.className = 'on'; b.onclick = () => { cur = i; erase = false; $('pers').classList.remove('on'); palUI(); }; h.append(b); }); };
-      const thumbs = () => { const h = $('psp'); h.innerHTML = ''; SP[kind].forEach(([id, label]) => { const b = document.createElement('button'); b.type = 'button'; if (id === sp) b.className = 'on'; const t = document.createElement('canvas'); t.width = t.height = 32; const o = SPR.canvasOf(SPR.parse(SPR.enc(SPR.make(id, c1, c2)))); t.getContext('2d').drawImage(o.c, 0, 0); b.append(t, label); b.onclick = () => { sp = id; if (id === 'duck') { c1 = '#4f86c6'; c2 = '#f2d14a'; swatches($('pc1'), MAINC[kind], () => c1, v => c1 = v); swatches($('pc2'), ACCC[kind], () => c2, v => c2 = v); } rebuild(); thumbs(); }; h.append(b); }); };
+      const thumbs = () => { const h = $('psp'); h.innerHTML = ''; SP[kind].forEach(([id, label]) => { const b = document.createElement('button'); b.type = 'button'; if (id === sp) b.className = 'on'; const t = document.createElement('canvas'); t.width = t.height = 32; const o = SPR.canvasOf(SPR.parse(SPR.enc(SPR.make(id, ...(id !== sp && START[id] || [c1, c2]))))); t.getContext('2d').drawImage(o.c, 0, 0); b.append(t, label); b.onclick = () => { sp = id; if (START[id]) { [c1, c2] = START[id]; swatches($('pc1'), MAINC[kind], () => c1, v => c1 = v); swatches($('pc2'), ACCC[kind], () => c2, v => c2 = v); } rebuild(); thumbs(); }; h.append(b); }); };
       function rebuild() { const s = SPR.make(sp, c1, c2); pal = s.pal; grid = s.grid.split(''); cur = 1; erase = false; $('pers').classList.remove('on'); palUI(); draw(); thumbs(); }
       const kinds = () => document.querySelectorAll('#pkind button').forEach(b => b.classList.toggle('on', b.dataset.k === kind));
-      document.querySelectorAll('#pkind button').forEach(b => b.onclick = () => { kind = b.dataset.k; sp = SP[kind][0][0]; c1 = MAINC[kind][0]; c2 = ACCC[kind][0]; kinds(); swatches($('pc1'), MAINC[kind], () => c1, v => c1 = v); swatches($('pc2'), ACCC[kind], () => c2, v => c2 = v); rebuild(); });
+      document.querySelectorAll('#pkind button').forEach(b => b.onclick = () => { kind = b.dataset.k; sp = SP[kind][0][0]; [c1, c2] = START[sp] || [MAINC[kind][0], ACCC[kind][0]]; kinds(); swatches($('pc1'), MAINC[kind], () => c1, v => c1 = v); swatches($('pc2'), ACCC[kind], () => c2, v => c2 = v); rebuild(); });
       swatches($('pc1'), MAINC[kind], () => c1, v => c1 = v); swatches($('pc2'), ACCC[kind], () => c2, v => c2 = v); kinds(); rebuild();
       const put = (x, y) => { if (x < 0 || y < 0 || x > 31 || y > 31) return; const v = erase ? '.' : cur.toString(16); grid[y * 32 + x] = v; if (mirror) grid[y * 32 + 31 - x] = v; };
       const cell = e => { const r = c.getBoundingClientRect(); return [Math.floor((e.clientX - r.left) / r.width * 32), Math.floor((e.clientY - r.top) / r.height * 32)]; };
@@ -4185,7 +4235,7 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
   function show(act) {
     if (act === 'about') open(`<h3 id="gptitle">About me</h3>${(PF.about || []).map(t => `<p>${t}</p>`).join('')}<div class="glinks">${Object.entries(PF.links || {}).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k)} ↗</a>`).join('')}</div>`);
     else if (act === 'contact') open(`<h3 id="gptitle">Something hard to explain? Let’s talk.</h3><p>Tell me what your company does, and I’ll help you explain it on screen, in print and at events.</p><p>I’m open to design roles in healthtech, data and AI, and in event, print and packaging design.</p>${PF.email ? `<p class="gmail"><a href="mailto:${esc(PF.email)}">${esc(PF.email)}</a></p>` : ''}<div class="glinks">${PF.email ? `<a href="mailto:${esc(PF.email)}">Email me ↗</a>` : ''}${Object.entries(PF.links || {}).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k)} ↗</a>`).join('')}</div>`);
-    else if (act === 'join') { open(`<h3 id="gptitle" tabindex="-1">Make a creature</h3><p class="mkp">Pick one, choose its colours and paint over it if you like. It floats in my pond with your name under it.</p><form id="gform" class="mk" autocomplete="off" novalidate>
+    else if (act === 'join') { open(`<h3 id="gptitle" tabindex="-1">Make a creature</h3><p class="mkp">Pick one, choose its colours and paint over it if you like. It lives in my pond with your name above it.</p><form id="gform" class="mk" autocomplete="off" novalidate>
       <div class="ptabs mk-kind" id="pkind"><button type="button" data-k="animal">Animal</button><button type="button" data-k="flower" class="on">Flower</button></div>
       <div class="psp mk-sp" id="psp"></div>
       <canvas class="mk-art" id="pdc" width="32" height="32" aria-label="Pixel preview, paint on it to edit"></canvas>
@@ -4194,7 +4244,7 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
       <div class="pcol mk-paint"><span>Paint with</span><div class="pal" id="ppal"></div></div>
       <div class="ptools mk-tools"><button type="button" id="pmir">Mirror: off</button><button type="button" id="pers">Eraser</button><button type="button" id="pclr">Reset</button></div>
       <input type="hidden" name="art" id="partf">
-      <label class="mk-name">Name<input name="name" maxlength="40" required placeholder="Your name"></label><label class="mk-work">Where you work<input name="work" maxlength="60" placeholder="Company"></label><label class="mk-email">Email, only I can see it<input name="email" type="email" maxlength="120" required placeholder="Your email"></label><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" class="mk-send">Drop it in the pond</button><div class="gmsg mk-msg" id="gmsg" role="status"></div></form>`); card.classList.add('maker'); try { card.querySelector('h3').focus({ preventScroll: true }); } catch (e) {} window.__initDraw && window.__initDraw(); }
+      <label class="mk-name">Name<input name="name" maxlength="40" required placeholder="Your name"></label><label class="mk-work">Where you work<input name="work" maxlength="60" placeholder="Company"></label><label class="mk-email">Email, only I can see it<input name="email" type="email" maxlength="120" required placeholder="Your email"></label><label class="mk-note">Message (optional)<textarea name="message" maxlength="1500" rows="2" placeholder="Say hello, or tell me what you’re working on"></textarea></label><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" class="mk-send">Drop it in the pond</button><div class="gmsg mk-msg" id="gmsg" role="status"></div></form>`); card.classList.add('maker'); try { card.querySelector('h3').focus({ preventScroll: true }); } catch (e) {} window.__initDraw && window.__initDraw(); }
   }
   gal.addEventListener('click', e => { const s = e.target.closest('.sp'); if (s) show(s.dataset.act); });
   gal.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { const s = e.target.closest && e.target.closest('.sp'); if (s) { e.preventDefault(); show(s.dataset.act); } } });
@@ -4202,11 +4252,11 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel.classList.contains('on')) close(); });
   card.addEventListener('submit', async e => {
     if (e.target.id !== 'gform') return; e.preventDefault(); const f = new FormData(e.target), m = document.getElementById('gmsg'); m.className = 'gmsg'; m.textContent = ''; if (f.get('website')) return;
-    const S = window.__sky, name = S.clean(f.get('name'), 40), work = S.clean(f.get('work'), 60), email = S.clean(f.get('email'), 120), art = String(f.get('art') || ''); let bad = S.valid(name, email); if (!bad && (art.split('|')[1] || art).replace(/\./g, '').length < 12) bad = 'Pick an animal or a flower first.';
+    const S = window.__sky, name = S.clean(f.get('name'), 40), work = S.clean(f.get('work'), 60), email = S.clean(f.get('email'), 120), message = S.cleanMsg(f.get('message')), art = String(f.get('art') || ''); let bad = S.valid(name, email); if (!bad && (art.split('|')[1] || art).replace(/\./g, '').length < 12) bad = 'Pick an animal or a flower first.';
     if (bad) { m.className = 'gmsg err'; m.textContent = bad.replace('star has a label', 'creature has a label'); return; }
-    const btn = e.target.querySelector('[type=submit]'); btn.disabled = true;
-    try { const res = await S.save(name, work, email, art); m.textContent = res.shared ? 'Your creature is floating. Welcome to the pond.' : 'Your creature is floating on this device. Sign in to Claude to put it in the shared pond.'; setTimeout(close, 1400); }
-    catch (err) { m.className = 'gmsg err'; m.textContent = 'Could not save just now. Please try again.'; }
+    const btn = e.target.querySelector('[type=submit]'); btn.disabled = true; m.textContent = 'Sending…';
+    try { await S.save(name, work, email, art, message, 'pond'); m.textContent = message ? 'It’s in the pond, and your message is on its way to me.' : 'It’s in the pond. Welcome.'; setTimeout(close, 1800); }
+    catch (err) { m.className = 'gmsg err'; m.textContent = S.failed; }
     btn.disabled = false;
   });
   document.addEventListener('pointermove', e => { const c = document.getElementById('cur'), t = e.target.closest && e.target.closest('.gz'); if (c && t) { c.classList.add('hov'); c.dataset.label = t.dataset.gl || ''; } });
@@ -4420,8 +4470,9 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
     }
     /* ---------- pond-pixel pass: scenery drawn in the same cells, light and grid as the pond ---------- */
     const lc = document.createElement('canvas'); lc.id = 'wpx'; lc.setAttribute('aria-hidden', 'true'); hgrid.parentNode.insertBefore(lc, hgrid); let lx = lc.getContext('2d'), oc = document.createElement('canvas'), ox = oc.getContext('2d');
-    let CS = 6, CH = 6; const LBL = [];
-    const cX = wx => ((wx - cam.x) * cam.z + vw / 2) / CS + FX, cY = wy => ((wy - cam.y) * cam.z + vh / 2) / CH + FY;
+    let CS = 6, CH = 6; const LBL = [], ISL = {};
+    /* the camera only ever moves these by whole cells (IX, IY), so an island can't flicker between two rows while the map pans */
+    const cX = wx => (wx * cam.z + vw / 2) / CS - IX, cY = wy => (wy * cam.z + vh / 2) / CH - IY;
     function R(x, y, w, h, col) { const a = Math.round(cX(x)), b = Math.round(cY(y)), c = Math.round(cX(x + w)), d = Math.round(cY(y + h)); lx.fillStyle = col; lx.fillRect(a, b, Math.max(1, c - a), Math.max(1, d - b)); }
     function D(x, y, rx, ry, col) { const cx = cX(x), cy = cY(y), a = rx * cam.z / CS, b = (ry == null ? rx : ry) * cam.z / CH; if (a < .3) return; lx.fillStyle = col; for (let r = Math.floor(cy - b); r <= Math.ceil(cy + b); r++) { const t = (r + .5 - cy) / b; if (t * t > 1) continue; const hw = a * Math.sqrt(1 - t * t), x0 = Math.round(cx - hw), x1 = Math.round(cx + hw); if (x1 > x0) lx.fillRect(x0, r, x1 - x0, 1); else if (hw > .25) lx.fillRect(Math.round(cx - .5), r, 1, 1); } }
     function Dl(x, y, r, col, hi, sh) { if (sh) D(x + r * .22, y + r * .3, r, r, 'rgba(0,12,14,.26)'); D(x, y, r, r, col); if (hi) D(x - r * .28, y - r * .3, r * .55, r * .5, hi); }
@@ -4454,7 +4505,10 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
       const el = (x, y, rx, ry, c) => { bb(BX + x - rx, BY + y - ry, BX + x + rx + 1, BY + y + ry + 1, c); lx.fillStyle = c; for (let dy = -ry; dy <= ry; dy++) { const hw = Math.round(rx * Math.sqrt(Math.max(0, 1 - (dy / ry) ** 2))); lx.fillRect(BX + x - hw, BY + y + dy, hw * 2 + 1, 1); } };
       const wxOf = c => ((c - FX) * CS - vw / 2) / cam.z + cam.x, wyOf = c => ((c - FY) * CH - vh / 2) / cam.z + cam.y;
       const hitC = (x, y, w, h, act) => hits.push({ x: wxOf(BX + x), y: wyOf(BY + y), w: w * CS / cam.z, h: h * CH / cam.z, act });
-      const hitBB = act => { if (BB && BB[2] > BB[0]) hits.push({ x: wxOf(BB[0] - 3), y: wyOf(BB[1] - 3), w: (BB[2] - BB[0] + 6) * CS / cam.z, h: (BB[3] - BB[1] + 6) * CH / cam.z, act, isl: 1 }); BB = null; };
+      const hitBB = act => { if (BB && BB[2] > BB[0]) { /* remember the widest outline, so the glow ring doesn't wobble with the reeds */
+        const k = cam.z.toFixed(3) + '|' + CS + '|' + CH, o = ISL[act], q = [BB[0] - BX, BB[1] - BY, BB[2] - BX, BB[3] - BY], m = ISL[act] = o && o.k === k ? { k, q: [Math.min(o.q[0], q[0]), Math.min(o.q[1], q[1]), Math.max(o.q[2], q[2]), Math.max(o.q[3], q[3])] } : { k, q };
+        BB = [BX + m.q[0], BY + m.q[1], BX + m.q[2], BY + m.q[3]]; }
+        if (BB && BB[2] > BB[0]) hits.push({ x: wxOf(BB[0] - 3), y: wyOf(BB[1] - 3), w: (BB[2] - BB[0] + 6) * CS / cam.z, h: (BB[3] - BB[1] + 6) * CH / cam.z, act, isl: 1 }); BB = null; };
       const ringC = (x, y, rx, ry, a) => { lx.fillStyle = `rgba(200,245,236,${a.toFixed(3)})`; const n = Math.ceil(Math.max(rx, ry) * 4); for (let i = 0; i < n; i++) { const an = i / n * 6.2832; lx.fillRect(BX + Math.round(x + Math.cos(an) * rx), BY + Math.round(y + Math.sin(an) * ry), 1, 1); } };
       const rings = (x, y, rx, ry, ph) => { for (let k = 0; k < 2; k++) { const u = (t * .2 + ph + k / 2) % 1; ringC(x, y, rx + u * 9, ry + u * 3.5, .45 * (1 - u)); } };
       const polyC = (pts, c) => { let y0 = 1e9, y1 = -1e9; pts.forEach(q => { y0 = Math.min(y0, q[1]); y1 = Math.max(y1, q[1]); bb(BX + q[0], BY + q[1], BX + q[0] + 1, BY + q[1] + 1, c); }); lx.fillStyle = c; for (let r = Math.floor(y0); r <= Math.ceil(y1); r++) { const yy = r + .5, xs = []; for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length]; if ((a[1] <= yy) !== (b[1] <= yy)) xs.push(a[0] + (yy - a[1]) / (b[1] - a[1]) * (b[0] - a[0])); } xs.sort((m, n) => m - n); for (let i = 0; i + 1 < xs.length; i += 2) { const x0 = Math.round(xs[i]), x1 = Math.round(xs[i + 1]); if (x1 > x0) lx.fillRect(BX + x0, BY + r, x1 - x0, 1); } } };
@@ -4613,8 +4667,8 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
       /* paper boats drifting */
       [[1500, 2050, '#f4efe4', '#d6cfc0', 2], [4200, 1300, '#bfe3f2', '#8cc4de', 3]].forEach(([x, y, c, cd, i]) => { const bx = x + Math.sin(t * .1 + i) * 120, by = y + Math.sin(t * 1.3 + i) * 4; if (!vis(bx, by, 150)) return; ripW(bx, by, 80, 46, t, i * .3); paperBoat(bx, by, 60, Math.sin(t * .1 + i) * .3 + i, c, cd); });
     }
-    let FX = 0, FY = 0;
-    function pixelSize() { const pt = window.__pondTick && window.__pondTick(performance.now(), cam.x * cam.z / (pixelSize.cw || 8), cam.y * cam.z / (pixelSize.ch || 8)); if (pt) { pixelSize.cw = pt.cw; pixelSize.ch = pt.chh; FX = pt.fx; FY = pt.fy; gs1.style.setProperty('--tx', (-FX * pt.cw).toFixed(2) + 'px'); gs1.style.setProperty('--ty', (-FY * pt.chh).toFixed(2) + 'px'); } if (lc.width !== hs.width || lc.height !== hs.height) { lc.width = hs.width; lc.height = hs.height; } CS = pixelSize.cw || 8; CH = pixelSize.ch || 8; }
+    let FX = 0, FY = 0, IX = 0, IY = 0;
+    function pixelSize() { const pt = window.__pondTick && window.__pondTick(performance.now(), cam.x * cam.z / (pixelSize.cw || 8), cam.y * cam.z / (pixelSize.ch || 8)); if (pt) { pixelSize.cw = pt.cw; pixelSize.ch = pt.chh; FX = pt.fx; FY = pt.fy; IX = pt.ix; IY = pt.iy; gs1.style.setProperty('--tx', (-FX * pt.cw).toFixed(2) + 'px'); gs1.style.setProperty('--ty', (-FY * pt.chh).toFixed(2) + 'px'); } if (lc.width !== hs.width || lc.height !== hs.height) { lc.width = hs.width; lc.height = hs.height; } CS = pixelSize.cw || 8; CH = pixelSize.ch || 8; }
     function draw(t) {
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); const s = dpr * cam.z, W_ = () => ctx.setTransform(s, 0, 0, s, dpr * (vw / 2 - cam.x * cam.z), dpr * (vh / 2 - cam.y * cam.z)); W_(); ctx.imageSmoothingEnabled = false;
       const x0 = cam.x - vw / 2 / cam.z - 400, x1 = cam.x + vw / 2 / cam.z + 400, y0 = cam.y - vh / 2 / cam.z - 400, y1 = cam.y + vh / 2 / cam.z + 400, vis = (x, y, r) => x > x0 - r && x < x1 + r && y > y0 - r && y < y1 + r;
