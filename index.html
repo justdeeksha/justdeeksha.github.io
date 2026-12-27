@@ -1712,7 +1712,7 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
       <button class="ghint gz" data-gl="Up" id="gup">↑ Back to the map</button>
     </section>
   </div>
-  <div class="gbar"><div class="glogo">Deeksha Goyal<small>Visual designer · Illustrator</small></div><nav class="gnav"><button data-nav="work">Work</button><button data-nav="about">About</button><button data-nav="resume">Resume</button><button data-nav="contact">Hello</button><button data-nav="pond">Pond</button><button data-nav="stars">Stars</button></nav></div>
+  <div class="gbar"><div class="glogo">Deeksha Goyal<small>Visual designer · Illustrator</small></div><nav class="gnav"><button data-nav="work">Work</button><button data-nav="about">About</button><button data-nav="resume">Resume</button><button data-nav="contact">Hello</button><button data-nav="pond">Pond</button></nav></div>
   <div class="gdots"><button class="on" data-sec="0" aria-label="Map"></button><button data-sec="1" aria-label="Visitors"></button></div>
 </div>
 <div id="rsm" role="dialog" aria-modal="true" aria-labelledby="bkname"><div class="book" data-lenis-prevent>
@@ -1855,7 +1855,7 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
   <a class="skip" href="#t-work">Skip to the work</a>
   <header class="th" id="tech">
     <a class="tlogo" href="#tech"><b>Deeksha Goyal</b><span>Visual designer</span></a>
-    <nav class="tnav" aria-label="Work menu"><a href="#t-work">Work</a><a href="#t-about">About</a><a href="#t-experience">Experience</a><a class="tbtn" href="#t-contact">Say hello</a></nav>
+    <nav class="tnav" aria-label="Work menu"><a href="#t-work">Work</a><a href="#t-about">About</a><a href="#t-experience">Experience</a><a href="#t-sky">Stars</a><a class="tbtn" href="#t-contact">Say hello</a></nav>
   </header>
   <section class="thero">
     <div class="thero-copy">
@@ -3683,7 +3683,7 @@ document.addEventListener('pointermove', e => { const c = document.getElementByI
   }, { passive: true });
   /* opening a panel is what clicking an island does; the nav buttons sail you to the island instead */
   window.__navOpen = k => { if (k === 'resume') window.__openResume && window.__openResume(); else show(k); };
-  gal.querySelectorAll('.gnav button').forEach(b => b.onclick = () => { const k = b.dataset.nav; if (k === 'stars') { clearTimeout(window.__navT); setHash('stars', true); openStars(); return; }
+  gal.querySelectorAll('.gnav button').forEach(b => b.onclick = () => { const k = b.dataset.nav; 
     if (document.body.classList.contains('tech') || !window.__flyIsland) { if (k === 'work') { goSec(0); setFocus(false); } else if (k === 'pond') goSec(1); else window.__navOpen(k); return; }
     const sec0 = !gal.classList.contains('sec1'); close(); window.__closeResume && window.__closeResume(); goSec(0); setFocus(false); const there = sec0 && window.__flyIsland(k) === true; if (!sec0) window.__flyIsland(k);
     /* the menu only sails to the island; the visitor opens it by clicking the island, or by pressing the menu button again */
