@@ -1432,11 +1432,6 @@ html body.tech .wtoggle .o2{color:#fff;border-color:transparent}
 .techworld .hello h2{margin:0;font-weight:400;font-size:clamp(38px,6.4vw,96px);letter-spacing:-.045em;line-height:1;color:#fff}
 .techworld .hello h2 .it{font-size:1.06em}
 .techworld .hello p{font-size:clamp(17px,1.5vw,21px);line-height:1.5;max-width:30em;margin:22px 0 clamp(34px,4vw,56px);color:#17121a}
-.techworld .hello .mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;border-top:1px solid rgba(23,18,26,.35);padding-top:26px}
-.techworld .hello .mail>a:first-child{font-size:clamp(19px,2.9vw,42px);letter-spacing:-.035em;font-weight:500;color:#17121a;text-decoration:none;overflow-wrap:anywhere}
-.techworld .hello .mail>a:first-child:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
-.techworld .hello .copy{border:0;border-radius:999px;background:#17121a;color:#fff;font:500 15px 'Poppins',sans-serif;padding:13px 22px;cursor:pointer;min-width:132px}
-.techworld .hello .copy:hover{background:#fff;color:#17121a}
 .techworld .hello .soc{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:16px;font-weight:500}
 .techworld .hello .soc a{color:#17121a;text-underline-offset:4px}
 .techworld .hello a:focus-visible,.techworld .hello button:focus-visible{outline:3px solid #17121a;outline-offset:4px}
@@ -1716,11 +1711,9 @@ body:has(#gpanel.on .maker) #badge{display:none}
 @media (max-width:820px){.xp>li,.edu{grid-template-columns:1fr}}
 /* contact */
 .techworld .hello h2{font-size:clamp(38px,5.6vw,84px)}
-.techworld .hello #ctp p{max-width:34em;margin:0 0 12px;font-size:clamp(17px,1.35vw,20px);line-height:1.5;letter-spacing:0}
-.techworld .hello #ctp p:first-child{margin-top:26px;font-size:clamp(20px,1.9vw,27px);line-height:1.35;letter-spacing:-.015em;max-width:30em}
-.techworld .hello #ctp{margin-bottom:clamp(30px,4vw,52px)}
 .techworld .hello .soc a{display:inline-flex;align-items:center;min-height:44px}
-.techworld .tfoot{flex-wrap:wrap;gap:8px 24px}
+.techworld .tfoot{flex-wrap:wrap;gap:8px 24px;color:#17121a;background:#ef5b3e;border-top-color:rgba(23,18,26,.35);box-shadow:0 0 0 100vmax #ef5b3e;clip-path:inset(0 -100vmax)}
+.techworld .tcta-band{padding-bottom:clamp(48px,6vw,88px)}
 /* guestbook: readable small print */
 #t-sky .skyp{color:#b5bac6;font-size:16px}#t-sky .skyform label{font-size:13.5px}#t-sky .skyform small{font-size:13px;color:#a7acb9}#t-sky .skyform small a{color:#fff}#t-sky .skycount{color:#a7acb9}
 /* project pages: what a picture really is */
@@ -1967,11 +1960,6 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
     <ol class="xp" id="xp"></ol>
     <div class="edu" id="edu"></div>
   </section>
-  <section class="tcta-band" id="t-contact">
-    <div class="hello"><h2 id="cth"></h2><div id="ctp"></div>
-      <div class="mail"><a id="tmail" href="#">email</a><button class="copy" id="tcopy" type="button">Copy email</button></div>
-      <div class="soc" id="csoc"></div></div>
-  </section>
   <section class="tsec" id="t-sky">
     <button type="button" class="skyx" id="skyx">← Back to the map</button>
     <div class="thead"><h2 id="skyh">Leave a little <span class="it">light.</span></h2></div>
@@ -1992,7 +1980,10 @@ if(/^#?$|^#(tech|t-|p-)/.test(location.hash))document.body.classList.add('tech')
     </div>
     <div class="skycount" id="skycount"></div>
   </section>
-  <footer class="tfoot"><span>© 2026 Deeksha Goyal</span><a href="#top">Daydream, the interactive version</a><a href="#tech">Back to top ↑</a></footer>
+  <section class="tcta-band" id="t-contact">
+    <div class="hello"><h2 id="cth"></h2><div class="soc" id="csoc"></div></div>
+  </section>
+  <footer class="tfoot"><span>© 2026 Deeksha Goyal</span><a href="#tech">Back to top ↑</a></footer>
 </div>
 <button id="badge" class="wtoggle" aria-label="Portfolio view: Tech, the professional portfolio. Press to switch to Daydream, an interactive portfolio world."><i class="wt-tip" aria-hidden="true"></i><span class="wt-knob"></span><b class="o1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 15a3.5 3.5 0 0 1-.4-6.98A5 5 0 0 1 14.8 7.4 3.8 3.8 0 0 1 14.5 15Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Daydream</b><b class="o2"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 17 6.5v7L10 17.5 3 13.5v-7ZM3 6.5l7 4 7-4M10 10.5v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Tech</b></button>
 
@@ -2470,7 +2461,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape') { if (drawer.classLis
 /* the star form opens over the Daydream side */
 const skyd = $('#skyd'), skySec = $('#t-sky'); let skyFrom = null;
 function openStars() { if (skyd.classList.contains('on')) return; skyFrom = document.activeElement; skyd.append(skySec); skyd.classList.add('on'); skyd.scrollTop = 0; const g = $('#gal'); if (g) g.inert = true; $('#skyx').focus({ preventScroll: true }); }
-function closeStars() { if (!skyd.classList.contains('on')) return; skyd.classList.remove('on'); $('#t-contact').after(skySec); const g = $('#gal'); if (g) g.inert = false; if (skyFrom && skyFrom.focus) skyFrom.focus({ preventScroll: true }); }
+function closeStars() { if (!skyd.classList.contains('on')) return; skyd.classList.remove('on'); $('#t-contact').before(skySec); const g = $('#gal'); if (g) g.inert = false; if (skyFrom && skyFrom.focus) skyFrom.focus({ preventScroll: true }); }
 $('.skip').addEventListener('click', () => setTimeout(() => $('#t-work').focus({ preventScroll: true }), 60));
 const leaveStars = () => { setHash('top'); closeStars(); };
 $('#skyx').onclick = leaveStars; addEventListener('keydown', e => { if (e.key === 'Escape' && skyd.classList.contains('on')) leaveStars(); });
@@ -3261,13 +3252,10 @@ drawCases();
 if (location.hash.startsWith('#work-')) window.__workLink(location.hash.slice(1));
 $('#abh').innerHTML = `${esc(P.aboutTitle[0])} <span class="it">${esc(P.aboutTitle[1])}</span>`;
 $('#abt').innerHTML = P.about.map(a => `<p class="say">${starred(a[0])}</p>`).join('');
-$('#cth').innerHTML = `${esc(P.contact.title[0])} <span class="it">${esc(P.contact.title[1])}</span>`;
-$('#ctp').innerHTML = P.contact.text.map((x, i) => `<p class="${i ? 'open' : ''}">${esc(x)}</p>`).join('');
-$('#csoc').innerHTML = Object.entries(P.links).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k)} ↗</a>`).join('') + `<a href="${esc(P.resumePdf)}" download target="_blank" rel="noopener">Download CV</a>`;
+$('#cth').innerHTML = `<span class="it">${esc(P.contact.title[1])}</span>`;
+$('#csoc').innerHTML = `<a href="mailto:${esc(P.email)}">${esc(P.email)}</a>` + ['LinkedIn', 'Instagram', 'Behance'].map(k => `<a href="${esc(P.links[k])}" target="_blank" rel="noopener">${k} ↗</a>`).join('');
 $('#xp').innerHTML = P.experience.map(x => `<li class="${x.main ? 'main' : ''}"><time>${esc(x.when)}</time><div><h3>${esc(x.who)}</h3>${x.roles ? `<ul class="xr">${x.roles.map(([r, d]) => `<li>${esc(r)}<small>${esc(d)}</small></li>`).join('')}</ul>` : `<span>${esc(x.role)}</span>`}</div><div>${x.text.map(p => `<p>${esc(p)}</p>`).join('')}${(x.see || []).map(k => `<button type="button" data-p="${esc(k)}">See ${esc(P.projects[k].title)}</button>`).join('')}</div></li>`).join('');
 $('#edu').innerHTML = `<div><h3>Education</h3><p><b>${esc(P.education.degree)}</b><br>${esc(P.education.school)}<br>${esc(P.education.when)}</p></div><div><h3>Design toolkit</h3><ul>${P.toolkit.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Languages</h3><ul>${P.languages.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
-$('#tmail').href = 'mailto:' + P.email; $('#tmail').textContent = P.email;
-$('#tcopy').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText(P.email); b.textContent = 'Copied'; } catch (x) { const r = document.createRange(); r.selectNodeContents($('#tmail')); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = 'Selected, now copy'; } setTimeout(() => b.textContent = 'Copy email', 2200); };
 { let y0 = 0; addEventListener('scroll', () => { const y = scrollY; if (Math.abs(y - y0) < 8) return; $('#badge').classList.toggle('tuck', isTech() && y > y0 && y > 300); y0 = y; }, { passive: true }); }
 $$('#techworld .rv').forEach(el => io.observe(el));
 /* keep the last words of a text together, so no word sits alone on the last line (also for panels drawn later) */
