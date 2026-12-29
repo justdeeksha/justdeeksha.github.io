@@ -3245,11 +3245,11 @@ techCity($('#heroIso'));
 /* ===== tech page ===== */
 techCity($('#heroIso'));
 (() => { const h = document.getElementById('tech'), set = () => { if (h && h.offsetHeight) document.documentElement.style.setProperty('--thh', h.offsetHeight + 'px'); }; set(); addEventListener('resize', set); addEventListener('load', set); document.addEventListener('click', e => { if (e.target.closest && e.target.closest('.wtoggle')) setTimeout(set, 60); }); })();
-const PIL = [['Digital Communication', 'Website and landing-page design that structures complex product information through visual hierarchy, illustration and consistent visual language, developed in collaboration with developers.', sceneWeb],
-  ['Editorial & Information Design', 'Presentations, white papers, publications and sales materials that organise complex information into clear, navigable visual narratives.', sceneDeck],
-  ['Conceptual Illustration', 'Visual metaphors and illustration systems that make technical, abstract and unfamiliar subjects more approachable.', sceneIll],
-  ['Print & Spatial Communication', 'Extending visual identities into brochures, printed collateral, event booths and physical environments.', scenePrint],
-  ['Packaging & Material Exploration', 'Exploring the relationship between illustration, paper, structure and interaction through packaging concepts, physical prototypes and augmented reality.', scenePack]];
+const PIL = [['Digital Communication', 'Websites and landing pages for complex products.', sceneWeb],
+  ['Editorial & Information Design', 'Presentations, white papers and sales material.', sceneDeck],
+  ['Conceptual Illustration', 'Visual metaphors for technical ideas.', sceneIll],
+  ['Print & Spatial Communication', 'Brochures, event booths and signage.', scenePrint],
+  ['Packaging & Material Exploration', 'Paper prototypes and augmented reality.', scenePack]];
 $('#pillars').innerHTML = PIL.map(([t,d,f],i)=>`<article class="pillar rv" style="--d:${i*.08}s"><div class="pic">${f()}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join('');
 const cases = $('#cases'); let curChap = 'All';
 const HOV = matchMedia('(hover:hover)').matches, pics = (n, cls) => `src="${IMG(n)}" srcset="images/s-${n}.webp 1000w, ${IMG(n)} 2000w" sizes="(max-width:820px) 100vw, ${cls === 'full' ? '1220px' : '720px'}"`;
